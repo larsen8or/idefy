@@ -8,25 +8,25 @@ Står i Squarespace under Code Injection, feltet Header, og indlæses på alle s
 
 ### 1.1 Strukturerede data (JSON-LD): organisation, brand og website
 
-```html
+```
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.idefy.global/#organization","name":"AIKON Media","url":"https://aikon.media/","email":"tl@aikon.nu","telephone":"+45 31 48 81 97","taxID":"27655343","address":{"@type":"PostalAddress","streetAddress":"Hvidemosevej 13A","postalCode":"4070","addressLocality":"Kirke Hyllinge","addressCountry":"DK"},"founder":{"@type":"Person","name":"Thomas Larsen"},"brand":{"@id":"https://www.idefy.global/#brand"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","url":"https://www.idefy.global/contact","email":"tl@aikon.nu","availableLanguage":"English"},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","merchantReturnLink":"https://www.idefy.global/refunds-and-returns","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":14,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnFeesCustomerResponsibility","refundType":"https://schema.org/FullRefund","returnPolicyCountry":"DK"}},{"@type":"Brand","@id":"https://www.idefy.global/#brand","name":"iDEFY","url":"https://www.idefy.global/","logo":"https://images.squarespace-cdn.com/content/v1/6aeeeecb0756137545022120/dc9180a4-88db-465a-bbb8-5c99bda414b8/iDEFY_logo_sort_checkout.png","slogan":"Enough is enough","description":"A movement of people who defy injustice in an intelligent, non-violent way, manifested in casual apparel."},{"@type":"WebSite","@id":"https://www.idefy.global/#website","url":"https://www.idefy.global/","name":"iDEFY","description":"A movement of people who defy injustice in an intelligent, non-violent way, manifested in casual apparel.","inLanguage":"en","publisher":{"@id":"https://www.idefy.global/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.idefy.global/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
 ```
 
 ### 1.2 Beskrivelse ved deling (og:description)
 
-```html
+```
 <meta property="og:description" content="iDEFY is a movement - a statement manifested in clothing. It’s an intelligent, quiet way of being defiant about all the injustice going on around the world.">
 ```
 
 ### 1.3 Beskrivelse på kategorisiderne
 
-```html
+```
 <script>(function(){var m=document.querySelector('meta[name="description"]');if(!m){m=document.createElement('meta');m.name='description';document.head.appendChild(m);}if(!m.content.trim())m.content='iDEFY is a movement - a statement manifested in clothing. It’s an intelligent, quiet way of being defiant about all the injustice going on around the world.';})();</script>
 ```
 
 ### 1.4 Skrifttypen Space Grotesk fra Google Fonts
 
-```html
+```
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@ Står i Squarespace under Code Injection, feltet Header, og indlæses på alle s
 
 ### 1.5 CSS for hele sitet
 
-```html
+```
 <style>
 html { font-size: 100% !important; }
 :root {
@@ -1242,7 +1242,7 @@ html.idf-noneu .idf-pdp__vat { display: none !important; }
 
 ### 1.6 Områder, priser og moms
 
-```html
+```
 <script>
 (function () {
   var R = [
@@ -1324,7 +1324,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.1 Sidehovedet (HTML): logo, søgefelt, områdevælger, kurv, konto og menu
 
-```html
+```
 <template id="idf-header-tpl">
 <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><symbol id="idf-s-logo" viewBox="159 163.9167 4996.0117 1195.0324"><g fill="rgb(1,1,1)"><path d="M2919.4 1038.3V1358.9H1924.3V164.0H2919.4V488.7H2286.5V601.1H2919.4V925.9H2286.5V1038.3H2919.4ZM3040.2 164.0H3943.7V488.7H3402.4V601.1H3943.7V925.9H3402.4V1358.9H3040.2ZM4730.5 794.7 4730.6 1358.9H4393.3V789.0L4332.4 694.0C4264.0 587.3 4270.7 597.6 4110.2 353.4C4045.5 254.9 3991.7 172.0 3990.6 169.1C3988.9 164.9 4028.5 164.1 4185.5 164.9L4382.5 166.0L4444.7 266.0C4478.9 320.9 4521.2 389.1 4538.7 417.5C4556.2 445.8 4572.1 469.3 4574.2 469.5C4576.2 469.8 4621.4 401.6 4674.5 318.0L4771.2 166.0L4963.1 164.9L5155.0 163.9L5041.6 332.4C4979.3 425.1 4883.8 567.0 4829.4 647.8L4730.5 794.7ZM1187.1 1351.1C1208.1 1356.9 1203.7 1358.6 917.8 1358.7L650.3 1358.9V164.0H958.1C1247.6 164.0 1266.0 164.4 1268.0 171.2C1277.4 203.1 1346.7 502.6 1354.1 542.8C1360.4 577.6 1360.6 627.6 1354.5 649.5C1351.9 658.9 1342.3 675.0 1333.2 685.4C1299.7 723.5 1253.2 732.4 1206.1 710.0C1177.9 696.6 1143.6 662.9 1129.1 634.6C1117.4 611.5 1100.8 546.5 1097.6 510.4C1095.6 488.3 1095.1 478.9 1090.8 476.4C1087.6 474.7 1082.4 476.5 1073.3 479.7C1072.2 480.0 1071.2 480.4 1070.1 480.8C1057.9 485.0 1040.7 488.5 1031.9 488.6C1014.9 488.7 967.7 471.8 949.4 459.0C943.3 454.7 937.5 451.2 936.4 451.2C935.3 451.2 933.4 491.0 932.2 539.7C930.5 610.5 927.9 639.0 919.5 682.3C881.4 879.3 812.7 1078.8 733.2 1223.7C723.8 1240.8 718.0 1254.8 720.4 1254.8C726.9 1254.8 779.2 1194.9 800.6 1162.9C851.9 1086.1 900.7 960.6 930.9 828.0C934.5 812.0 941.9 782.3 947.3 762.0L957.0 725.1L967.9 743.6C982.0 767.8 1019.4 805.5 1047.9 824.5C1061.1 833.2 1069.5 841.5 1067.9 844.2C1066.4 846.8 1059.8 856.8 1053.2 866.5C1033.7 895.3 1028.1 915.8 1027.9 959.2C1027.7 1006.6 1037.3 1035.8 1062.4 1064.3L1078.7 1082.8L1062.0 1099.1C1052.9 1108.0 1040.3 1125.6 1034.2 1138.2C1018.9 1169.4 1018.3 1217.2 1032.8 1249.4C1039.6 1264.7 1051.4 1279.9 1066.8 1294.2C1093.3 1318.5 1135.1 1336.7 1187.1 1351.1ZM1729.5 1113.1C1721.0 1115.4 1711.3 1117.2 1707.8 1116.9C1704.3 1116.6 1662.2 1113.0 1614.1 1108.8C1566.0 1104.6 1470.5 1096.3 1401.8 1090.4C1108.5 1065.0 1118.7 1066.7 1092.9 1041.7C1043.3 993.8 1053.2 890.0 1110.1 860.4C1113.6 858.6 1116.3 857.0 1119.1 855.7C1137.2 847.0 1160.0 848.3 1426.5 862.7C1443.0 863.6 1460.4 864.6 1478.8 865.6C1546.4 869.2 1635.5 873.6 1676.9 875.3C1740.6 878.0 1754.4 879.8 1766.4 886.7C1788.3 899.4 1795.2 917.4 1795.2 961.3C1794.9 1055.8 1775.8 1100.2 1729.5 1113.1ZM1776.2 832.0C1765.2 839.2 1716.0 839.8 1616.2 833.9C1585.3 832.1 1476.6 826.6 1374.7 821.8C1272.8 817.0 1172.7 810.2 1152.3 806.7C1091.6 796.5 1047.9 774.9 1015.6 739.1C994.5 715.8 983.8 693.1 976.9 656.9C971.7 629.8 971.8 619.1 977.3 571.0C980.9 540.8 984.3 515.5 985.0 514.9C1003.2 521.8 1022.4 527.2 1031.9 527.1C1040.7 527.0 1057.9 523.5 1070.1 519.3C1070.7 519.1 1071.3 518.9 1071.9 518.6L1069.4 543.9C1061.3 612.9 1115.1 702.4 1184.1 734.7C1212.3 747.9 1217.3 748.9 1256.1 748.9C1293.0 748.9 1300.1 747.6 1318.8 737.8C1357.9 717.2 1384.0 679.5 1393.0 630.8L1398.1 601.1L1590.3 601.1L1782.5 601.1L1789.9 612.4C1796.4 622.3 1797.3 634.3 1797.3 711.3C1797.3 805.4 1794.8 819.8 1776.2 832.0ZM1523.4 1348.2C1494.2 1354.2 1408.6 1356.4 1372.6 1351.9C1212.8 1332.4 1116.0 1302.7 1081.8 1262.8C1038.6 1212.3 1050.1 1141.0 1106.1 1112.3C1127.5 1101.3 1138.8 1101.6 1306.0 1117.6C1388.7 1125.5 1578.1 1142.7 1644.5 1148.3C1716.7 1154.5 1730.5 1158.9 1735.2 1177.4C1739.5 1194.8 1717.7 1233.1 1685.2 1265.2C1640.0 1309.9 1593.8 1333.6 1523.4 1348.2ZM1773.1 479.7C1763.5 488.7 1762.6 488.7 1583.7 488.7H1404.0L1391.3 477.3C1380.3 467.4 1377.2 459.4 1368.1 417.9C1362.4 391.6 1353.1 350.4 1347.6 326.3C1332.3 260.3 1321.3 209.5 1318.5 191.8C1317.1 183.0 1314.8 172.9 1313.5 169.4C1311.2 163.6 1320.3 163.1 1398.0 165.2C1495.6 167.7 1528.8 173.2 1580.1 195.1C1663.9 231.1 1718.6 281.4 1756.8 357.6C1784.1 412.1 1790.9 462.9 1773.1 479.7Z"/><path d="M159.0 620.7H521.2V1358.9H159.0V620.7Z"/><path d="M340.1 521.7Q264.0 521.7 211.5 472.5Q159.0 423.3 159.0 342.8Q159.0 262.3 211.5 213.1Q264.0 164.0 340.1 164.0Q418.3 164.0 469.8 213.1Q521.2 262.3 521.2 342.8Q521.2 423.3 469.8 472.5Q418.3 521.7 340.1 521.7Z"/></g></symbol><symbol id="idf-s-payoff" viewBox="159 163.9167 4996.0117 1814.7994"><g fill="rgb(1,1,1)"><path d="M2919.4 1038.3V1358.9H1924.3V164.0H2919.4V488.7H2286.5V601.1H2919.4V925.9H2286.5V1038.3H2919.4ZM3040.2 164.0H3943.7V488.7H3402.4V601.1H3943.7V925.9H3402.4V1358.9H3040.2ZM4730.5 794.7 4730.6 1358.9H4393.3V789.0L4332.4 694.0C4264.0 587.3 4270.7 597.6 4110.2 353.4C4045.5 254.9 3991.7 172.0 3990.6 169.1C3988.9 164.9 4028.5 164.1 4185.5 164.9L4382.5 166.0L4444.7 266.0C4478.9 320.9 4521.2 389.1 4538.7 417.5C4556.2 445.8 4572.1 469.3 4574.2 469.5C4576.2 469.8 4621.4 401.6 4674.5 318.0L4771.2 166.0L4963.1 164.9L5155.0 163.9L5041.6 332.4C4979.3 425.1 4883.8 567.0 4829.4 647.8L4730.5 794.7ZM1187.1 1351.1C1208.1 1356.9 1203.7 1358.6 917.8 1358.7L650.3 1358.9V164.0H958.1C1247.6 164.0 1266.0 164.4 1268.0 171.2C1277.4 203.1 1346.7 502.6 1354.1 542.8C1360.4 577.6 1360.6 627.6 1354.5 649.5C1351.9 658.9 1342.3 675.0 1333.2 685.4C1299.7 723.5 1253.2 732.4 1206.1 710.0C1177.9 696.6 1143.6 662.9 1129.1 634.6C1117.4 611.5 1100.8 546.5 1097.6 510.4C1095.6 488.3 1095.1 478.9 1090.8 476.4C1087.6 474.7 1082.4 476.5 1073.3 479.7C1072.2 480.0 1071.2 480.4 1070.1 480.8C1057.9 485.0 1040.7 488.5 1031.9 488.6C1014.9 488.7 967.7 471.8 949.4 459.0C943.3 454.7 937.5 451.2 936.4 451.2C935.3 451.2 933.4 491.0 932.2 539.7C930.5 610.5 927.9 639.0 919.5 682.3C881.4 879.3 812.7 1078.8 733.2 1223.7C723.8 1240.8 718.0 1254.8 720.4 1254.8C726.9 1254.8 779.2 1194.9 800.6 1162.9C851.9 1086.1 900.7 960.6 930.9 828.0C934.5 812.0 941.9 782.3 947.3 762.0L957.0 725.1L967.9 743.6C982.0 767.8 1019.4 805.5 1047.9 824.5C1061.1 833.2 1069.5 841.5 1067.9 844.2C1066.4 846.8 1059.8 856.8 1053.2 866.5C1033.7 895.3 1028.1 915.8 1027.9 959.2C1027.7 1006.6 1037.3 1035.8 1062.4 1064.3L1078.7 1082.8L1062.0 1099.1C1052.9 1108.0 1040.3 1125.6 1034.2 1138.2C1018.9 1169.4 1018.3 1217.2 1032.8 1249.4C1039.6 1264.7 1051.4 1279.9 1066.8 1294.2C1093.3 1318.5 1135.1 1336.7 1187.1 1351.1ZM1729.5 1113.1C1721.0 1115.4 1711.3 1117.2 1707.8 1116.9C1704.3 1116.6 1662.2 1113.0 1614.1 1108.8C1566.0 1104.6 1470.5 1096.3 1401.8 1090.4C1108.5 1065.0 1118.7 1066.7 1092.9 1041.7C1043.3 993.8 1053.2 890.0 1110.1 860.4C1113.6 858.6 1116.3 857.0 1119.1 855.7C1137.2 847.0 1160.0 848.3 1426.5 862.7C1443.0 863.6 1460.4 864.6 1478.8 865.6C1546.4 869.2 1635.5 873.6 1676.9 875.3C1740.6 878.0 1754.4 879.8 1766.4 886.7C1788.3 899.4 1795.2 917.4 1795.2 961.3C1794.9 1055.8 1775.8 1100.2 1729.5 1113.1ZM1776.2 832.0C1765.2 839.2 1716.0 839.8 1616.2 833.9C1585.3 832.1 1476.6 826.6 1374.7 821.8C1272.8 817.0 1172.7 810.2 1152.3 806.7C1091.6 796.5 1047.9 774.9 1015.6 739.1C994.5 715.8 983.8 693.1 976.9 656.9C971.7 629.8 971.8 619.1 977.3 571.0C980.9 540.8 984.3 515.5 985.0 514.9C1003.2 521.8 1022.4 527.2 1031.9 527.1C1040.7 527.0 1057.9 523.5 1070.1 519.3C1070.7 519.1 1071.3 518.9 1071.9 518.6L1069.4 543.9C1061.3 612.9 1115.1 702.4 1184.1 734.7C1212.3 747.9 1217.3 748.9 1256.1 748.9C1293.0 748.9 1300.1 747.6 1318.8 737.8C1357.9 717.2 1384.0 679.5 1393.0 630.8L1398.1 601.1L1590.3 601.1L1782.5 601.1L1789.9 612.4C1796.4 622.3 1797.3 634.3 1797.3 711.3C1797.3 805.4 1794.8 819.8 1776.2 832.0ZM1523.4 1348.2C1494.2 1354.2 1408.6 1356.4 1372.6 1351.9C1212.8 1332.4 1116.0 1302.7 1081.8 1262.8C1038.6 1212.3 1050.1 1141.0 1106.1 1112.3C1127.5 1101.3 1138.8 1101.6 1306.0 1117.6C1388.7 1125.5 1578.1 1142.7 1644.5 1148.3C1716.7 1154.5 1730.5 1158.9 1735.2 1177.4C1739.5 1194.8 1717.7 1233.1 1685.2 1265.2C1640.0 1309.9 1593.8 1333.6 1523.4 1348.2ZM1773.1 479.7C1763.5 488.7 1762.6 488.7 1583.7 488.7H1404.0L1391.3 477.3C1380.3 467.4 1377.2 459.4 1368.1 417.9C1362.4 391.6 1353.1 350.4 1347.6 326.3C1332.3 260.3 1321.3 209.5 1318.5 191.8C1317.1 183.0 1314.8 172.9 1313.5 169.4C1311.2 163.6 1320.3 163.1 1398.0 165.2C1495.6 167.7 1528.8 173.2 1580.1 195.1C1663.9 231.1 1718.6 281.4 1756.8 357.6C1784.1 412.1 1790.9 462.9 1773.1 479.7Z"/><path d="M159.0 620.7H521.2V1358.9H159.0V620.7Z"/><path d="M340.1 521.7Q264.0 521.7 211.5 472.5Q159.0 423.3 159.0 342.8Q159.0 262.3 211.5 213.1Q264.0 164.0 340.1 164.0Q418.3 164.0 469.8 213.1Q521.2 262.3 521.2 342.8Q521.2 423.3 469.8 472.5Q418.3 521.7 340.1 521.7Z"/><path d="M159.0 1865.8V1471.0H402.1V1513.8H206.3V1645.8H386.3V1688.7H206.3V1823.0H404.9V1865.8ZM478.2 1865.8V1590.0H521.7V1636.8H529.6Q538.6 1617.1 560.3 1601.0Q582.0 1584.9 624.4 1584.9Q655.4 1584.9 679.9 1597.9Q704.5 1610.9 719.1 1636.2Q733.8 1661.6 733.8 1698.9V1865.8H689.2V1702.2Q689.2 1661.1 668.6 1642.4Q648.0 1623.8 613.1 1623.8Q573.0 1623.8 547.9 1649.8Q522.8 1675.7 522.8 1727.1V1865.8ZM951.6 1873.7Q909.8 1873.7 877.9 1856.3Q846.1 1838.8 828.3 1806.9Q810.5 1775.0 810.5 1731.6V1724.2Q810.5 1681.4 828.3 1649.2Q846.1 1617.1 877.9 1599.6Q909.8 1582.1 951.6 1582.1Q993.3 1582.1 1025.2 1599.6Q1057.0 1617.1 1074.8 1649.2Q1092.6 1681.4 1092.6 1724.2V1731.6Q1092.6 1775.0 1074.8 1806.9Q1057.0 1838.8 1025.2 1856.3Q993.3 1873.7 951.6 1873.7ZM951.6 1833.7Q995.6 1833.7 1021.8 1805.8Q1048.0 1777.8 1048.0 1730.4V1725.4Q1048.0 1678.0 1021.8 1650.1Q995.6 1622.1 951.6 1622.1Q908.1 1622.1 881.6 1650.1Q855.1 1678.0 855.1 1725.4V1730.4Q855.1 1777.8 881.6 1805.8Q908.1 1833.7 951.6 1833.7ZM1278.2 1870.9Q1248.3 1870.9 1223.2 1857.9Q1198.1 1845.0 1183.7 1819.3Q1169.3 1793.6 1169.3 1757.0V1590.0H1213.9V1753.6Q1213.9 1794.8 1234.5 1813.4Q1255.1 1832.0 1290.0 1832.0Q1329.5 1832.0 1354.9 1806.0Q1380.3 1780.1 1380.3 1728.8V1590.0H1424.9V1865.8H1381.4V1819.0H1373.5Q1364.5 1838.8 1342.5 1854.8Q1320.5 1870.9 1278.2 1870.9ZM1504.4 1729.3V1721.4Q1504.4 1678.0 1521.9 1647.0Q1539.4 1615.9 1569.3 1599.0Q1599.2 1582.1 1634.7 1582.1Q1678.1 1582.1 1701.6 1598.7Q1725.0 1615.4 1736.3 1635.7H1744.2V1590.0H1786.5V1930.2Q1786.5 1952.7 1774.1 1965.7Q1761.6 1978.7 1737.9 1978.7H1550.7V1939.2H1726.1Q1743.0 1939.2 1743.0 1922.3V1817.3H1735.1Q1728.4 1829.7 1715.9 1841.6Q1703.5 1853.4 1683.8 1861.0Q1664.0 1868.7 1634.7 1868.7Q1599.2 1868.7 1569.3 1851.7Q1539.4 1834.8 1521.9 1803.5Q1504.4 1772.2 1504.4 1729.3ZM1646.6 1829.2Q1689.4 1829.2 1716.2 1802.1Q1743.0 1775.0 1743.0 1727.6V1723.1Q1743.0 1675.2 1716.2 1648.4Q1689.4 1621.6 1646.6 1621.6Q1604.2 1621.6 1576.9 1648.4Q1549.5 1675.2 1549.5 1723.1V1727.6Q1549.5 1775.0 1576.9 1802.1Q1604.2 1829.2 1646.6 1829.2ZM1880.1 1865.8V1471.0H1924.7V1634.0H1932.6Q1938.2 1621.6 1949.8 1610.6Q1961.3 1599.6 1979.7 1592.2Q1998.0 1584.9 2026.2 1584.9Q2057.2 1584.9 2081.8 1598.2Q2106.3 1611.4 2121.0 1636.5Q2135.7 1661.6 2135.7 1698.9V1865.8H2091.1V1702.2Q2091.1 1661.1 2070.5 1642.4Q2049.9 1623.8 2014.9 1623.8Q1974.9 1623.8 1949.8 1649.8Q1924.7 1675.7 1924.7 1727.1V1865.8ZM2370.9 1865.8V1590.0H2415.5V1865.8ZM2393.4 1547.1Q2383.8 1547.1 2377.3 1540.8Q2370.9 1534.6 2370.9 1525.0Q2370.9 1515.1 2377.3 1508.8Q2383.8 1502.5 2393.4 1502.5Q2402.9 1502.5 2409.2 1508.8Q2415.5 1515.1 2415.5 1525.0Q2415.5 1534.6 2409.2 1540.8Q2402.9 1547.1 2393.4 1547.1ZM2620.2 1873.7Q2568.9 1873.7 2533.7 1850.0Q2498.4 1826.4 2491.1 1775.0L2533.4 1765.4Q2537.9 1792.5 2550.3 1808.0Q2562.7 1823.5 2581.0 1830.0Q2599.4 1836.5 2620.2 1836.5Q2651.3 1836.5 2669.3 1824.1Q2687.4 1811.7 2687.4 1790.8Q2687.4 1769.4 2670.2 1760.6Q2653.0 1751.9 2623.1 1746.2L2599.9 1742.3Q2573.4 1737.8 2551.4 1728.2Q2529.4 1718.6 2516.4 1702.2Q2503.5 1685.9 2503.5 1661.1Q2503.5 1623.8 2532.2 1603.0Q2561.0 1582.1 2608.4 1582.1Q2655.2 1582.1 2684.3 1603.2Q2713.3 1624.4 2721.8 1662.8L2680.0 1673.5Q2675.0 1643.6 2655.8 1631.4Q2636.6 1619.3 2608.4 1619.3Q2580.2 1619.3 2563.8 1629.8Q2547.5 1640.2 2547.5 1660.5Q2547.5 1680.2 2563.0 1689.6Q2578.5 1698.9 2604.4 1703.4L2627.6 1707.3Q2656.9 1712.4 2680.3 1721.1Q2703.7 1729.9 2717.6 1746.2Q2731.4 1762.6 2731.4 1789.1Q2731.4 1829.7 2701.2 1851.7Q2671.0 1873.7 2620.2 1873.7ZM3077.8 1873.7Q3036.0 1873.7 3004.4 1856.0Q2972.8 1838.2 2955.3 1806.0Q2937.8 1773.9 2937.8 1731.6V1724.8Q2937.8 1681.9 2955.3 1649.8Q2972.8 1617.6 3003.9 1599.9Q3034.9 1582.1 3074.9 1582.1Q3113.9 1582.1 3143.8 1598.7Q3173.7 1615.4 3190.6 1646.4Q3207.5 1677.4 3207.5 1719.2V1739.5H2982.4Q2984.1 1784.0 3011.2 1809.1Q3038.3 1834.2 3078.9 1834.2Q3114.4 1834.2 3133.6 1817.9Q3152.8 1801.5 3162.9 1779.0L3201.3 1797.6Q3192.8 1815.1 3177.9 1832.6Q3162.9 1850.0 3139.0 1861.9Q3115.0 1873.7 3077.8 1873.7ZM2983.0 1702.8H3162.4Q3160.1 1664.4 3136.1 1643.0Q3112.2 1621.6 3074.9 1621.6Q3037.1 1621.6 3012.9 1643.0Q2988.6 1664.4 2983.0 1702.8ZM3285.4 1865.8V1590.0H3328.8V1636.8H3336.7Q3345.7 1617.1 3367.4 1601.0Q3389.2 1584.9 3431.5 1584.9Q3462.5 1584.9 3487.0 1597.9Q3511.6 1610.9 3526.2 1636.2Q3540.9 1661.6 3540.9 1698.9V1865.8H3496.3V1702.2Q3496.3 1661.1 3475.7 1642.4Q3455.2 1623.8 3420.2 1623.8Q3380.1 1623.8 3355.0 1649.8Q3329.9 1675.7 3329.9 1727.1V1865.8ZM3758.7 1873.7Q3716.9 1873.7 3685.0 1856.3Q3653.2 1838.8 3635.4 1806.9Q3617.6 1775.0 3617.6 1731.6V1724.2Q3617.6 1681.4 3635.4 1649.2Q3653.2 1617.1 3685.0 1599.6Q3716.9 1582.1 3758.7 1582.1Q3800.4 1582.1 3832.3 1599.6Q3864.1 1617.1 3881.9 1649.2Q3899.7 1681.4 3899.7 1724.2V1731.6Q3899.7 1775.0 3881.9 1806.9Q3864.1 1838.8 3832.3 1856.3Q3800.4 1873.7 3758.7 1873.7ZM3758.7 1833.7Q3802.7 1833.7 3828.9 1805.8Q3855.1 1777.8 3855.1 1730.4V1725.4Q3855.1 1678.0 3828.9 1650.1Q3802.7 1622.1 3758.7 1622.1Q3715.2 1622.1 3688.7 1650.1Q3662.2 1678.0 3662.2 1725.4V1730.4Q3662.2 1777.8 3688.7 1805.8Q3715.2 1833.7 3758.7 1833.7ZM4085.3 1870.9Q4055.4 1870.9 4030.3 1857.9Q4005.2 1845.0 3990.8 1819.3Q3976.4 1793.6 3976.4 1757.0V1590.0H4021.0V1753.6Q4021.0 1794.8 4041.6 1813.4Q4062.2 1832.0 4097.1 1832.0Q4136.6 1832.0 4162.0 1806.0Q4187.4 1780.1 4187.4 1728.8V1590.0H4232.0V1865.8H4188.5V1819.0H4180.6Q4171.6 1838.8 4149.6 1854.8Q4127.6 1870.9 4085.3 1870.9ZM4311.5 1729.3V1721.4Q4311.5 1678.0 4329.0 1647.0Q4346.5 1615.9 4376.4 1599.0Q4406.3 1582.1 4441.8 1582.1Q4485.3 1582.1 4508.7 1598.7Q4532.1 1615.4 4543.4 1635.7H4551.3V1590.0H4593.6V1930.2Q4593.6 1952.7 4581.2 1965.7Q4568.7 1978.7 4545.1 1978.7H4357.8V1939.2H4533.2Q4550.1 1939.2 4550.1 1922.3V1817.3H4542.2Q4535.5 1829.7 4523.1 1841.6Q4510.6 1853.4 4490.9 1861.0Q4471.2 1868.7 4441.8 1868.7Q4406.3 1868.7 4376.4 1851.7Q4346.5 1834.8 4329.0 1803.5Q4311.5 1772.2 4311.5 1729.3ZM4453.7 1829.2Q4496.5 1829.2 4523.3 1802.1Q4550.1 1775.0 4550.1 1727.6V1723.1Q4550.1 1675.2 4523.3 1648.4Q4496.5 1621.6 4453.7 1621.6Q4411.4 1621.6 4384.0 1648.4Q4356.6 1675.2 4356.6 1723.1V1727.6Q4356.6 1775.0 4384.0 1802.1Q4411.4 1829.2 4453.7 1829.2ZM4687.2 1865.8V1471.0H4731.8V1634.0H4739.7Q4745.3 1621.6 4756.9 1610.6Q4768.4 1599.6 4786.8 1592.2Q4805.1 1584.9 4833.3 1584.9Q4864.4 1584.9 4888.9 1598.2Q4913.4 1611.4 4928.1 1636.5Q4942.8 1661.6 4942.8 1698.9V1865.8H4898.2V1702.2Q4898.2 1661.1 4877.6 1642.4Q4857.0 1623.8 4822.0 1623.8Q4782.0 1623.8 4756.9 1649.8Q4731.8 1675.7 4731.8 1727.1V1865.8Z"/></g></symbol></svg>
 <a class="idf-skip idf" href="#idf-main">Skip to content</a>
@@ -1362,7 +1362,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.2 Sidefoden (HTML)
 
-```html
+```
 <template id="idf-footer-tpl">
 <footer class="idf idf-footer">
   <a class="idf-footer__logo" href="/" aria-label="iDEFY, home"><svg aria-hidden="true" focusable="false" viewBox="0 0 4996.0117 1814.7994" preserveAspectRatio="xMinYMid meet"><use href="#idf-s-payoff"/></svg></a>
@@ -1406,7 +1406,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.3 Til toppen-pilen og Del-knappen med deledialogen (HTML)
 
-```html
+```
 <button class="idf idf-totop" id="idf-totop" type="button" aria-label="Back to top" hidden><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M440-160v-487L216-423l-56-57 320-320 320 320-56 57-224-224v487h-80Z"/></svg></button>
 <button class="idf idf-share" id="idf-share" type="button" aria-label="Share this page" aria-haspopup="dialog" aria-controls="idf-sharebox" aria-expanded="false"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M680-80q-50 0-85-35t-35-85q0-6 3-28L282-392q-16 15-37 23.5t-45 8.5q-50 0-85-35t-35-85q0-50 35-85t85-35q24 0 45 8.5t37 23.5l281-164q-2-7-2.5-13.5T560-760q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35q-24 0-45-8.5T598-672L317-508q2 7 2.5 13.5t.5 14.5q0 8-.5 14.5T317-452l281 164q16-15 37-23.5t45-8.5q50 0 85 35t35 85q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T720-200q0-17-11.5-28.5T680-240q-17 0-28.5 11.5T640-200q0 17 11.5 28.5T680-160ZM200-440q17 0 28.5-11.5T240-480q0-17-11.5-28.5T200-520q-17 0-28.5 11.5T160-480q0 17 11.5 28.5T200-440Zm508.5-291.5Q720-743 720-760t-11.5-28.5Q697-800 680-800t-28.5 11.5Q640-777 640-760t11.5 28.5Q663-720 680-720t28.5-11.5ZM680-200ZM200-480Zm480-280Z"/></svg></button>
 <div class="idf idf-sharebox" id="idf-sharebox" hidden>
@@ -1426,7 +1426,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.4 Områdeboksen ved første besøg (HTML)
 
-```html
+```
 <div class="idf idf-regbox" id="idf-regbox" hidden>
   <div class="idf-regbox__veil"></div>
   <div class="idf-regbox__panel" role="dialog" aria-modal="true" aria-labelledby="idf-regbox-t" aria-describedby="idf-regbox-d">
@@ -1448,7 +1448,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.5 Butikssidens adresse og sidens bredde
 
-```js
+```
 <script>
 (function () {
   var root = document.documentElement;
@@ -1466,7 +1466,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.6 Aktiv-tilstand på touchskærme
 
-```js
+```
   var PRESS_NAV = '.commerce-mini-cart-view-cart-button, .commerce-mini-cart-checkout-button, .cart-checkout-button, .cart-continue-button';
   function press(doc) {
     if (doc.idfPress) return;
@@ -1505,7 +1505,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.7 Sidehoved og sidefod sættes ind, og "Skip to content" får sit mål
 
-```js
+```
   function mount() {
     var h = document.getElementById('idf-header-tpl');
     var f = document.getElementById('idf-footer-tpl');
@@ -1522,7 +1522,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.8 Årstallet i sidefoden
 
-```js
+```
     var y = document.querySelector('.idf-year');
     function setYear() {
       var now = new Date(); y.textContent = now.getFullYear();
@@ -1534,7 +1534,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.9 Til toppen-pilen
 
-```js
+```
     var top = document.getElementById('idf-totop');
     if (top) {
       var covers = function () {
@@ -1603,7 +1603,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.10 Del-knappen og deledialogen
 
-```js
+```
     var share = document.getElementById('idf-share'), box = document.getElementById('idf-sharebox');
     if (share && box) {
       var panel = box.querySelector('.idf-sharebox__panel'), moreTxt = box.querySelector('[data-more]'), said = box.querySelector('[data-copied]'), moreT;
@@ -1666,7 +1666,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.11 Accordions lukket fra start og link til et afsnit på Manifesto
 
-```js
+```
     document.querySelectorAll('details[open]').forEach(function (d) { d.open = false; });
     document.documentElement.classList.add('idf-ready');
 
@@ -1683,7 +1683,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.12 "Read more"-links på forsiden
 
-```js
+```
     document.querySelectorAll('.idf-box__more a[aria-label^="Read more "]').forEach(function (a) {
       var s = document.createElement('span'); s.className = 'idf-sr'; s.textContent = a.getAttribute('aria-label').slice(9);
       a.removeAttribute('aria-label'); a.appendChild(s);
@@ -1698,7 +1698,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.13 Aktiv side i menuen og sidefoden
 
-```js
+```
     var path = location.pathname.replace(/\/$/, '') || '/';
     document.querySelectorAll('.idf-menu a, .idf-footer__col a').forEach(function (a) {
       if (a.getAttribute('href') === path) a.setAttribute('aria-current', 'page');
@@ -1707,7 +1707,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.14 Søgefelt og menu (dropdown): ét panel åbent ad gangen
 
-```js
+```
     var toggles = document.querySelectorAll('.idf-header [aria-controls]');
     function close(btn, focus) {
       btn.setAttribute('aria-expanded', 'false');
@@ -1740,7 +1740,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.15 Områdevælgeren (dropdown)
 
-```js
+```
   function region() {
     var reg = window.idfRegion;
     if (!reg) return;
@@ -1770,7 +1770,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.16 Butikslinks til det valgte områdes butik
 
-```js
+```
     var fix = function (scope) {
       if (!reg.cur) return;
       (scope || document).querySelectorAll('a[href^="/shop"]:not([data-region])').forEach(function (a) {
@@ -1788,7 +1788,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.17 Søgeresultater for det valgte område
 
-```js
+```
     if (location.pathname === '/search') (function () {
       var out = null, last = null, busy = 0;
       var SUF = new RegExp(', (' + reg.list.map(function (r) { return r[1]; }).join('|') + ')$');
@@ -1871,7 +1871,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.18 Områdeboksen ved første besøg
 
-```js
+```
     var box = document.getElementById('idf-regbox');
     if (!box || reg.cur) return;
     var panel = box.querySelector('.idf-regbox__panel'), list = box.querySelector('.idf-regbox__list'), need = box.querySelector('.idf-regbox__need');
@@ -1914,7 +1914,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.19 Kategorisidernes titel
 
-```js
+```
   function catTitle() {
     var re = new RegExp('^(.+?) ' + String.fromCharCode(8212) + ' Shop - iDEFY$');
     var fix = function () {
@@ -1929,7 +1929,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.20 Fejl 404 og søgesiden
 
-```js
+```
   function sysPages() {
     var sp = document.querySelector('.system-page');
     if (!sp) return;
@@ -1972,7 +1972,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.21 Søgning, der retter stavefejl
 
-```js
+```
   var SV = {"13a":["13A",2],"1501kc":["1501KC",1],"21yearold":["21-year-old",1],"2xl":["2XL",74],"3xl":["3XL",64],"4xl":["4XL",52],"5xl":["5XL",52],"6089m":["6089M",1],"64000l":["64000L",1],"able":["able",3],"about":["about",19],"above":["above",2],"abuse":["abuse",1],"abuses":["abuses",1],"accept":["accept",5],"accepted":["accepted",1],"accessibility":["Accessibility",5],"accessible":["accessible",1],"account":["account",10],"accountable":["accountable",1],"accounting":["accounting",1],"accounts":["accounts",6],"across":["across",2],"active":["active",1],"actual":["actual",2],"actually":["actually",2],"adapt":["adapt",1],"add":["Add",132],"added":["Added",133],"address":["address",4],"adjustable":["adjustable",1],"adult":["adult",2],"adults":["adults",1],"advance":["advance",3],"affected":["affected",1],"affects":["affects",2],"after":["after",9],"again":["again",1],"against":["against",9],"agency":["Agency",2],"agreement":["agreement",2],"aikon":["AIKON",11],"all":["All",30],"allover":["All-Over",20],"allows":["allows",2],"already":["already",1],"also":["also",6],"always":["always",1],"amnesty":["Amnesty",6],"amount":["amount",1],"analytics":["analytics",1],"and":["and",203],"angry":["angry",2],"animal":["Animal",7],"animals":["animals",3],"announce":["announce",1],"announced":["announced",1],"annual":["annual",2],"anonymously":["anonymously",1],"answer":["answer",2],"any":["any",12],"anyone":["anyone",2],"anything":["anything",5],"apparel":["apparel",6],"applies":["applies",2],"apply":["apply",3],"are":["are",50],"areas":["areas",1],"around":["around",7],"arrive":["arrive",2],"arrived":["arrived",2],"arrives":["arrives",5],"ask":["ask",3],"asked":["asked",1],"asks":["asks",1],"association":["Association",2],"attacks":["attacks",1],"audit":["audit",1],"audited":["audited",6],"auditors":["Auditors",1],"authorities":["authorities",1],"authority":["authority",1],"automated":["automated",1],"average":["average",2],"awareness":["awareness",1],"away":["away",2],"b426":["B426",1],"back":["back",14],"background":["background",1],"bad":["bad",1],"basic":["Basic",9],"basket":["basket",2],"beanie":["Beanie",40],"beanies":["beanies",20],"because":["because",15],"becomes":["becomes",2],"beechfield":["Beechfield",8],"been":["been",5],"before":["before",8],"behind":["behind",4],"being":["being",2],"belarus":["Belarus",1],"believe":["believe",3],"belong":["belong",4],"belongs":["belongs",1],"below":["below",3],"between":["between",1],"bigger":["bigger",2],"biggest":["biggest",1],"bill":["Bill",17],"billion":["billion",1],"binding":["binding",1],"bit":["bit",2],"black":["Black",90],"bleed":["bleed",1],"blend":["Blend",42],"blindly":["blindly",2],"board":["Board",1],"body":["body",1],"bookkeeping":["bookkeeping",1],"born":["born",3],"both":["both",3],"bottles":["bottles",2],"bottom":["bottom",1],"bought":["bought",3],"boxes":["boxes",1],"brand":["brand",7],"browser":["browser",4],"built":["built",1],"bullying":["bullying",3],"business":["business",1],"businesses":["businesses",1],"but":["but",6],"buy":["buy",1],"buying":["buying",2],"call":["call",1],"came":["came",1],"campaign":["campaign",1],"can":["can",40],"cancel":["cancel",2],"cannot":["cannot",9],"cap":["Cap",65],"caps":["Caps",17],"carbon":["carbon",5],"card":["Card",1],"care":["care",3],"careful":["careful",1],"carefully":["carefully",3],"carrier":["carrier",2],"carriers":["carriers",1],"cart":["Cart",132],"case":["case",1],"cases":["cases",2],"categories":["Categories",14],"caused":["caused",1],"ccdh":["CCDH",2],"center":["Center",3],"centimetres":["Centimetres",22],"centre":["Centre",3],"chain":["chain",1],"change":["change",6],"changed":["changed",1],"changes":["changes",2],"channel":["channel",1],"charge":["charge",1],"charity":["charity",2],"chart":["chart",2],"charts":["charts",4],"check":["Check",2],"checkout":["checkout",4],"chest":["Chest",13],"child":["child",2],"children":["children",11],"choose":["choose",3],"chose":["chose",2],"chosen":["chosen",1],"circularity":["circularity",1],"circumference":["circumference",18],"civilians":["civilians",1],"claimed":["claimed",1],"claims":["claims",1],"classic":["Classic",26],"clauses":["clauses",1],"clear":["Clear",15],"clearing":["clearing",1],"click":["click",14],"clicking":["clicking",2],"climate":["Climate",3],"close":["Close",9],"closedback":["Closed-Back",27],"clothes":["clothes",2],"clothing":["clothing",2],"code":["code",4],"collar":["collar",2],"colleague":["colleague",1],"collect":["collect",3],"collected":["collected",2],"collection":["Collection",7],"collections":["collections",3],"colours":["Colours",1],"come":["come",3],"comes":["comes",6],"comfortably":["comfortably",1],"commercially":["commercially",1],"commission":["Commission",1],"commitment":["commitment",1],"commitments":["commitments",1],"committed":["committed",1],"companies":["companies",9],"company":["company",6],"compare":["compare",3],"complain":["complain",2],"complaint":["complaint",2],"completely":["completely",1],"compliance":["Compliance",1],"comply":["comply",1],"concept":["concept",1],"condemn":["condemn",1],"confirmation":["confirmation",5],"conforms":["conforms",1],"consent":["consent",2],"conservation":["conservation",1],"consider":["consider",3],"consortium":["Consortium",1],"consumer":["consumer",7],"consumers":["Consumers",1],"consumption":["consumption",1],"contact":["contact",25],"content":["Content",2],"continue":["continue",1],"contractual":["contractual",1],"contrast":["contrast",1],"contributions":["contributions",1],"control":["control",1],"cookie":["cookie",3],"cookies":["cookies",3],"copy":["copy",2],"corporate":["corporate",1],"correct":["correct",3],"corrected":["corrected",1],"corruption":["corruption",5],"cost":["cost",4],"could":["could",2],"count":["count",2],"countering":["Countering",3],"countries":["countries",8],"country":["country",5],"cover":["cover",1],"covers":["covers",3],"crap":["crap",1],"create":["create",3],"created":["created",3],"creates":["creates",1],"creeping":["creeping",1],"crime":["crime",2],"crimea":["Crimea",1],"crimes":["crimes",2],"criticise":["criticise",1],"crown":["Crown",12],"cruelty":["cruelty",3],"cuba":["Cuba",1],"cuff":["Cuff",8],"cuffed":["Cuffed",11],"currently":["currently",1],"customers":["customers",1],"customs":["customs",6],"cuts":["cuts",1],"cvrno":["CVR-no",1],"cyberbullying":["cyberbullying",1],"damaged":["damaged",3],"danish":["Danish",3],"data":["data",17],"date":["date",2],"daughter":["daughter",1],"day":["day",6],"days":["days",10],"deal":["deal",1],"dear":["dear",1],"decided":["decided",1],"decisions":["decisions",1],"decline":["Decline",1],"defective":["defective",3],"defiant":["defiant",1],"defy":["defy",9],"delays":["Delays",2],"delete":["delete",1],"deleted":["deleted",3],"delivered":["delivered",1],"delivery":["delivery",7],"demand":["demand",1],"demonstrations":["demonstrations",1],"demonstrators":["demonstrators",1],"denmark":["Denmark",10],"depend":["depend",1],"depending":["Depending",3],"depends":["depends",4],"described":["described",1],"descriptions":["descriptions",1],"designs":["designs",3],"details":["details",7],"device":["device",1],"did":["did",3],"didn":["didn",1],"different":["different",1],"digital":["Digital",3],"dioxide":["dioxide",1],"direct":["direct",1],"direction":["direction",1],"directly":["directly",4],"directory":["directory",1],"displayed":["displayed",3],"dk4070":["DK-4070",1],"does":["does",15],"donates":["donates",1],"donating":["donating",2],"donation":["donation",2],"donations":["donations",2],"done":["done",1],"donetsk":["Donetsk",1],"down":["down",2],"draining":["draining",1],"drawing":["drawing",1],"drawings":["drawings",1],"dreamer":["dreamer",1],"dreams":["dreams",1],"due":["due",2],"duties":["duties",3],"each":["each",6],"earlystage":["early-stage",1],"ears":["ears",1],"economic":["economic",1],"ecuador":["Ecuador",1],"eight":["eight",3],"else":["else",5],"elsewhere":["elsewhere",1],"email":["email",14],"emails":["emails",1],"embroid":["EmbroiD",110],"embroidered":["embroidered",4],"embroiders":["embroiders",2],"embroidery":["embroidery",1],"employee":["employee",3],"employees":["employees",1],"enable":["enable",1],"enables":["enables",1],"end":["end",11],"engagement":["engagement",1],"enjoys":["enjoys",1],"enough":["Enough",10],"enter":["enter",1],"entered":["entered",1],"entire":["entire",1],"environment":["environment",4],"environmental":["environmental",2],"esg":["ESG",1],"est":["Est",1],"establish":["establish",1],"estimated":["estimated",1],"ethical":["ethical",3],"ethos":["Ethos",3],"european":["European",3],"euus":["EU-US",1],"even":["even",4],"events":["events",1],"every":["every",15],"everyone":["everyone",2],"everything":["Everything",2],"everywhere":["Everywhere",1],"exactly":["exactly",2],"example":["example",2],"except":["except",3],"exceptions":["exceptions",1],"exists":["exists",1],"expect":["expect",1],"expose":["expose",1],"exposes":["exposes",1],"express":["express",1],"extent":["extent",1],"external":["external",1],"facility":["facility",1],"fact":["fact",1],"fair":["Fair",3],"family":["family",1],"famous":["famous",1],"farmed":["farmed",1],"faulty":["faulty",2],"favourite":["favourite",1],"favourites":["favourites",1],"fear":["fear",1],"feel":["feel",1],"fees":["fees",2],"few":["few",7],"fight":["fight",1],"fights":["fights",3],"figures":["figures",1],"filter":["Filter",14],"filters":["Filters",14],"find":["find",6],"firmly":["firmly",1],"first":["first",7],"fit":["fit",3],"fitting":["fitting",1],"five":["five",2],"flat":["Flat",18],"flexfit":["Flexfit",3],"follow":["follow",5],"following":["following",1],"follows":["follows",1],"for":["for",48],"forehead":["forehead",1],"form":["form",12],"fought":["fought",1],"found":["found",7],"founded":["founded",1],"founder":["founder",8],"frame":["frame",1],"framework":["Framework",1],"fraud":["fraud",3],"free":["free",3],"from":["from",18],"front":["front",1],"frontier":["Frontier",1],"fulfil":["fulfil",1],"fulfils":["fulfils",1],"full":["full",1],"fullest":["fullest",1],"fully":["fully",1],"funded":["funded",2],"future":["future",1],"garment":["garment",1],"gathered":["gathered",1],"gaza":["Gaza",1],"gdpr":["GDPR",1],"generation":["Generation",1],"genocide":["genocide",3],"get":["get",15],"gets":["gets",1],"gildan":["Gildan",13],"give":["give",5],"given":["given",2],"gives":["gives",5],"global":["global",5],"globally":["globally",2],"globe":["globe",1],"goes":["goes",1],"going":["going",1],"google":["Google",2],"got":["got",1],"governance":["governance",1],"governed":["governed",1],"government":["government",2],"governments":["governments",2],"graphid":["GraphiD",94],"greater":["greater",1],"grey":["grey",1],"groups":["groups",1],"grow":["grow",1],"guidelines":["Guidelines",2],"had":["had",1],"hamster":["hamster",2],"hand":["hand",1],"handle":["handle",1],"handled":["handled",4],"handles":["handles",1],"hands":["hands",3],"happen":["happen",1],"happening":["happening",3],"happy":["happy",3],"harm":["Harm",4],"harmony":["harmony",1],"has":["has",36],"hat":["Hat",9],"hate":["hate",4],"have":["have",30],"head":["Head",18],"headwear":["headwear",3],"heart":["heart",2],"hearts":["hearts",1],"heavy":["Heavy",42],"heels":["heels",1],"height":["height",22],"help":["help",5],"helps":["helps",1],"here":["here",13],"hesitate":["hesitate",1],"hidden":["hidden",2],"higherrisk":["higher-risk",1],"highest":["highest",2],"him":["him",1],"his":["his",3],"history":["history",1],"hold":["hold",6],"holds":["holds",1],"holidays":["holidays",3],"hoodie":["Hoodie",46],"hoodies":["Hoodies",16],"hope":["hope",3],"horizontal":["horizontal",1],"hours":["hours",3],"how":["How",25],"human":["Human",10],"humanity":["humanity",1],"hvidemosevej":["Hvidemosevej",2],"hyllinge":["Hyllinge",2],"iapp":["IAPP",1],"iceland":["Iceland",1],"icon":["icon",3],"idea":["idea",2],"idefy":["iDEFY",73],"ideology":["ideology",1],"immediately":["immediately",3],"impact":["impact",1],"import":["import",3],"important":["important",1],"imprint":["Imprint",1],"inch":["inch",1],"inches":["Inches",22],"incident":["incident",1],"include":["include",1],"including":["including",2],"independent":["independent",3],"indirect":["indirect",1],"indirectly":["indirectly",1],"industry":["industry",1],"inevitable":["inevitable",1],"info":["Info",5],"information":["Information",4],"initial":["initial",1],"injustice":["injustice",14],"injustices":["injustices",3],"instead":["instead",1],"intelligent":["intelligent",6],"interest":["interest",1],"interfere":["interfere",1],"international":["International",11],"into":["into",5],"investigates":["investigates",1],"investors":["investors",1],"invoice":["invoice",1],"iran":["Iran",1],"issues":["issues",1],"item":["item",4],"items":["items",4],"its":["its",26],"itself":["itself",2],"join":["join",3],"just":["just",5],"justice":["justice",1],"keep":["keep",13],"keeping":["keeping",1],"kept":["kept",2],"keyboard":["keyboard",2],"kingdom":["Kingdom",1],"kirke":["Kirke",2],"know":["know",1],"korea":["Korea",1],"labor":["Labor",2],"labour":["labour",2],"landfill":["landfill",1],"large":["large",1],"larsen":["Larsen",3],"last":["last",3],"later":["later",3],"latest":["latest",1],"launch":["launch",1],"launched":["launched",1],"law":["law",9],"lawfully":["lawfully",1],"laws":["laws",1],"lay":["Lay",1],"learn":["learn",1],"least":["least",1],"leave":["leave",1],"left":["left",2],"legal":["Legal",7],"length":["length",50],"level":["level",2],"liability":["liability",2],"life":["life",4],"lift":["lift",1],"like":["like",6],"limit":["limit",3],"limited":["limited",2],"limits":["limits",2],"link":["link",3],"links":["links",1],"little":["little",1],"live":["live",12],"living":["living",1],"local":["local",1],"locally":["locally",1],"log":["log",2],"logged":["logged",1],"logo":["logo",3],"logos":["logos",5],"long":["long",7],"longer":["longer",2],"look":["look",3],"loop":["loop",1],"lose":["lose",1],"losses":["losses",1],"lost":["lost",1],"lot":["lot",1],"loud":["loud",3],"luhansk":["Luhansk",1],"made":["made",8],"major":["major",1],"make":["make",6],"makers":["makers",1],"makes":["makes",8],"making":["making",4],"man":["man",2],"manifested":["manifested",4],"manifesto":["Manifesto",2],"manual":["Manual",1],"manufactures":["manufactures",2],"many":["many",5],"maps":["maps",1],"march":["march",1],"marketing":["marketing",1],"match":["match",7],"matches":["matches",1],"matter":["matter",3],"may":["may",11],"maybe":["maybe",1],"measure":["Measure",12],"measurement":["measurement",3],"measurements":["measurements",5],"measuring":["measuring",1],"media":["Media",12],"meet":["meet",2],"meets":["meets",1],"member":["member",2],"members":["members",1],"mention":["mention",1],"mentioned":["mentioned",1],"mesh":["mesh",2],"message":["message",1],"messages":["messages",2],"meta":["Meta",2],"mexico":["Mexico",1],"might":["might",1],"military":["military",2],"million":["million",4],"mind":["mind",2],"misconduct":["misconduct",1],"misprinted":["misprinted",3],"mission":["mission",1],"mistake":["mistake",1],"mistakes":["mistakes",2],"molds":["molds",1],"moment":["moment",3],"money":["money",9],"monitor":["Monitor",1],"monitors":["monitors",1],"more":["more",32],"most":["most",3],"mouse":["mouse",1],"mouths":["mouths",1],"moved":["moved",1],"movement":["movement",11],"much":["much",1],"murdered":["murdered",1],"must":["must",1],"myself":["myself",1],"name":["name",10],"named":["named",1],"names":["names",1],"nationalities":["nationalities",1],"nations":["Nations",1],"natural":["natural",3],"nature":["nature",3],"necessary":["necessary",1],"need":["need",6],"needs":["needs",2],"neither":["neither",2],"nets":["nets",2],"never":["never",8],"new":["new",172],"newsletters":["newsletters",1],"next":["next",4],"ngos":["NGOs",3],"nobody":["Nobody",4],"none":["None",2],"nonprofit":["non-profit",1],"nonviolent":["non-violent",4],"north":["North",1],"norway":["Norway",1],"not":["not",42],"nothing":["nothing",9],"notice":["Notice",5],"november":["November",1],"now":["now",4],"number":["number",5],"object":["object",1],"oekotex":["Oeko-Tex",2],"off":["off",2],"offered":["offered",1],"offline":["offline",1],"ombudsperson":["ombudsperson",1],"once":["once",1],"one":["one",30],"oneman":["one-man",2],"ones":["ones",2],"online":["online",2],"only":["only",10],"open":["open",2],"opens":["opens",164],"operate":["operate",1],"oppose":["oppose",1],"opposing":["opposing",1],"order":["order",59],"ordered":["ordered",1],"orders":["orders",5],"ordinary":["ordinary",1],"organisation":["organisation",4],"organisations":["organisations",1],"other":["other",6],"others":["others",1],"our":["our",72],"ours":["ours",1],"out":["out",3],"outside":["outside",2],"over":["over",6],"own":["own",10],"owned":["owned",1],"owners":["owners",1],"owns":["owns",1],"packages":["Packages",1],"page":["page",15],"pages":["pages",2],"paid":["paid",8],"pain":["pain",1],"panel":["Panel",17],"parcel":["parcel",8],"part":["part",8],"partner":["partner",5],"partners":["partners",7],"partnership":["partnership",1],"passed":["passed",2],"passes":["passes",1],"password":["password",2],"patented":["patented",1],"pay":["pay",7],"payment":["payment",3],"payments":["Payments",3],"payoff":["Pay-Off",12],"peak":["Peak",24],"people":["people",13],"per":["per",2],"percentage":["percentage",1],"perfectly":["perfectly",1],"period":["period",1],"permission":["permission",1],"phones":["phones",1],"photo":["photo",2],"physical":["physical",1],"piece":["piece",5],"pieced":["pieced",1],"pieces":["pieces",1],"pinch":["Pinch",1],"pixels":["pixels",1],"place":["place",9],"placed":["placed",3],"places":["places",2],"placing":["placing",1],"plain":["plain",1],"planet":["planet",4],"plastic":["plastic",2],"platform":["platform",3],"platforms":["platforms",1],"please":["please",18],"point":["point",1],"points":["points",1],"policies":["policies",4],"policy":["policy",2],"pollution":["pollution",3],"pom":["Pom",22],"possible":["possible",5],"powerful":["powerful",1],"practices":["practices",1],"precise":["precise",1],"preserve":["preserve",2],"price":["price",3],"prices":["prices",5],"print":["print",3],"printed":["printed",4],"printful":["Printful",18],"prints":["prints",2],"privacy":["Privacy",7],"process":["process",1],"produced":["produced",1],"product":["product",14],"products":["products",8],"promote":["promote",1],"protect":["protect",3],"protected":["protected",2],"protection":["Protection",7],"provider":["provider",1],"published":["published",2],"publishes":["publishes",4],"pull":["pull",1],"purchase":["purchase",1],"purpose":["purpose",1],"questions":["Questions",1],"quiet":["quiet",5],"quietly":["quietly",1],"racism":["racism",1],"radicalised":["radicalised",1],"rape":["rape",1],"rather":["rather",1],"ratio":["ratio",1],"reached":["reached",1],"reaches":["reaches",2],"read":["Read",20],"reader":["reader",1],"readers":["readers",1],"reading":["reading",1],"real":["real",3],"realise":["realise",2],"reason":["reason",3],"receive":["receive",3],"received":["received",1],"recently":["recently",1],"records":["records",2],"recycled":["recycled",2],"reduce":["reduce",1],"refund":["refund",5],"refunds":["Refunds",5],"region":["region",4],"regions":["regions",1],"registered":["registered",1],"religion":["religion",1],"remain":["remain",1],"remember":["remember",2],"removal":["removal",4],"remove":["remove",1],"removing":["removing",7],"renewed":["Renewed",1],"replied":["replied",1],"reply":["reply",2],"report":["report",2],"require":["require",1],"requires":["requires",1],"rescued":["Rescued",1],"resist":["resist",2],"resistance":["resistance",2],"resource":["resource",1],"resources":["resources",1],"respect":["respect",1],"respects":["respects",1],"responsibility":["responsibility",11],"responsible":["responsible",5],"rest":["rest",1],"restore":["restore",2],"restrictions":["restrictions",1],"results":["results",14],"retro":["Retro",9],"return":["return",10],"returns":["Returns",5],"revenue":["revenue",1],"right":["right",3],"rights":["rights",17],"ruining":["ruining",1],"rule":["rule",1],"rules":["rules",3],"running":["running",1],"runs":["runs",3],"russia":["Russia",1],"safe":["safe",1],"safeguarding":["safeguarding",1],"sales":["sales",3],"same":["same",4],"save":["Save",5],"saved":["saved",2],"saw":["saw",1],"say":["say",2],"saying":["saying",2],"scale":["scale",2],"scan":["scan",1],"screen":["screen",5],"seam":["seam",1],"search":["search",7],"second":["second",3],"secure":["secure",1],"security":["security",2],"sedex":["Sedex",2],"see":["see",8],"seeing":["seeing",1],"seen":["seen",3],"sees":["sees",1],"selected":["selected",10],"sell":["sell",2],"send":["send",11],"sending":["sending",1],"sense":["sense",1],"sent":["sent",2],"serve":["serve",1],"service":["service",1],"services":["services",1],"seven":["seven",1],"sews":["sews",1],"sexism":["sexism",1],"share":["share",3],"sheep":["sheep",2],"ship":["ship",4],"shipped":["shipped",7],"shipping":["shipping",15],"ships":["ships",3],"shit":["shit",1],"shop":["Shop",12],"shopping":["shopping",1],"short":["short",1],"should":["should",3],"shoulder":["shoulder",2],"show":["show",3],"showing":["showing",1],"shown":["shown",2],"shows":["shows",5],"shut":["shut",1],"side":["side",1],"sign":["sign",1],"signal":["signal",1],"signed":["signed",1],"silently":["silently",1],"simply":["simply",1],"since":["since",6],"site":["site",1],"size":["size",27],"sleeve":["Sleeve",19],"sleeves":["sleeves",1],"slightly":["slightly",1],"slowly":["slowly",1],"small":["small",6],"snapback":["Snapback",9],"social":["social",5],"softstyle":["Softstyle",18],"solve":["solve",1],"some":["Some",4],"someone":["someone",1],"something":["something",3],"spandex":["spandex",1],"specific":["specific",2],"spot":["spot",1],"spread":["spread",1],"squarespace":["Squarespace",8],"staff":["staff",1],"stand":["stand",2],"standard":["standard",4],"standing":["Standing",1],"start":["start",3],"statement":["statement",4],"status":["status",6],"stock":["stock",1],"stop":["stop",1],"story":["story",2],"straight":["straight",2],"strap":["strap",1],"strategy":["strategy",1],"stretch":["stretch",1],"stretchfit":["stretch-fit",1],"strip":["Strip",1],"stripe":["Stripe",12],"strong":["strong",1],"structured":["Structured",10],"subject":["subject",1],"such":["such",3],"suffering":["suffering",1],"suppliers":["suppliers",2],"supply":["supply",1],"supporters":["supporters",3],"supports":["supports",1],"supposed":["supposed",1],"sure":["sure",1],"survive":["survive",1],"sustainability":["Sustainability",3],"sustainable":["sustainable",1],"sweatband":["sweatband",1],"switched":["switched",1],"symbols":["symbols",1],"syria":["Syria",1],"tables":["tables",1],"tackles":["tackles",1],"take":["take",14],"taken":["taken",2],"takes":["takes",3],"talk":["talk",1],"tap":["tap",3],"tape":["tape",7],"tapping":["tapping",2],"tax":["tax",1],"taxes":["taxes",3],"team":["team",1],"technical":["technical",1],"technology":["technology",1],"tee":["Tee",34],"telephone":["Telephone",1],"tell":["tell",4],"telling":["telling",1],"tells":["tells",1],"terms":["terms",8],"territories":["territories",1],"terrorism":["terrorism",2],"terrorist":["terrorist",1],"text":["text",2],"textiles":["textiles",1],"texts":["texts",2],"than":["than",18],"that":["that",44],"the":["the",285],"their":["their",8],"them":["them",19],"then":["Then",1],"there":["there",7],"these":["these",6],"they":["they",18],"thing":["thing",1],"things":["things",1],"think":["think",1],"this":["this",16],"thomas":["Thomas",3],"thought":["thought",1],"thousands":["thousands",1],"three":["three",1],"through":["through",14],"throughout":["throughout",3],"time":["time",9],"tiny":["tiny",1],"tip":["Tip",1],"today":["today",2],"together":["together",3],"told":["told",2],"ton":["ton",1],"tons":["tons",1],"top":["top",4],"track":["track",2],"tracking":["tracking",9],"trade":["trade",1],"trademark":["trademark",1],"transfer":["transfer",1],"transparency":["Transparency",5],"treat":["treat",1],"treating":["treating",1],"trials":["trials",1],"trucker":["Trucker",43],"trustees":["trustees",1],"try":["Try",10],"tshirt":["T-shirt",5],"tshirts":["T-shirts",16],"turn":["turn",1],"two":["two",7],"type":["type",1],"ukraine":["Ukraine",1],"under":["under",6],"unfair":["unfair",1],"unicef":["UNICEF",5],"unisex":["Unisex",68],"united":["United",3],"unlawful":["unlawful",1],"unless":["unless",3],"unsold":["unsold",2],"until":["until",5],"update":["update",1],"updated":["updated",1],"url":["URL",4],"usa":["USA",1],"use":["use",22],"used":["used",1],"using":["using",4],"usually":["usually",1],"utmost":["utmost",1],"value":["value",1],"vary":["vary",1],"vat":["VAT",1],"vendor":["Vendor",1],"venezuela":["Venezuela",1],"version":["version",1],"very":["very",1],"victims":["victims",1],"violations":["violations",1],"violence":["violence",4],"visit":["visit",9],"visited":["visited",1],"voice":["voice",1],"voluntary":["voluntary",1],"vulnerable":["vulnerable",1],"w3c":["W3C",1],"wage":["wage",1],"wait":["wait",1],"waived":["waived",1],"wake":["wake",1],"walk":["walk",1],"want":["want",8],"wanted":["wanted",1],"wants":["wants",2],"war":["war",4],"wars":["wars",2],"was":["was",7],"wash":["wash",1],"wasteful":["wasteful",1],"watch":["Watch",5],"water":["water",1],"way":["way",8],"wcag":["WCAG",3],"wealthy":["wealthy",1],"wear":["wear",3],"weather":["weather",1],"web":["Web",4],"website":["website",16],"weekdays":["weekdays",1],"weekends":["weekends",3],"weeks":["weeks",1],"welcome":["welcome",1],"well":["well",1],"were":["were",3],"what":["what",28],"whatever":["Whatever",1],"wheel":["wheel",2],"when":["When",21],"where":["where",18],"wherever":["wherever",2],"whether":["whether",1],"which":["which",10],"while":["while",2],"white":["White",81],"who":["Who",11],"whoever":["whoever",1],"whole":["whole",1],"why":["Why",12],"wide":["Wide",1],"width":["width",29],"wild":["wild",1],"will":["will",17],"window":["window",164],"with":["with",36],"withdraw":["withdraw",1],"within":["within",4],"without":["without",5],"woke":["woke",1],"women":["Women",9],"work":["work",12],"worked":["worked",3],"worker":["worker",1],"working":["working",5],"works":["works",9],"world":["world",20],"worldwide":["worldwide",1],"worth":["worth",1],"would":["would",4],"wrap":["WRAP",3],"write":["Write",1],"written":["written",2],"wrong":["wrong",3],"wwf":["WWF",6],"year":["year",6],"years":["years",2],"yes":["Yes",2],"you":["you",161],"young":["young",2],"your":["your",104],"yourself":["yourself",6],"yupoong":["Yupoong",12],"zipped":["Zipped",25],"zoom":["zoom",1]}, svOrig = null;
   var svNorm = function (w) { return w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); };
   var svDist = function (a, b, max) {
@@ -2042,7 +2042,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.22 Søgefelterne: tastaturet lukker ved Enter
 
-```js
+```
   document.addEventListener('keydown', function (e) {
     var t = e.target;
     if ((e.key === 'Enter' || e.keyCode === 13) && t && t.matches && t.matches('input[type="search"], .sqs-search-page-input input')) setTimeout(function () { t.blur(); }, 0);
@@ -2051,7 +2051,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.23 Forsidens topbillede (hero): billedskift og pauseknap
 
-```js
+```
   function hero() {
     var el = document.querySelector('.idf-hero');
     if (!el || el.dataset.run || !el.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -2142,7 +2142,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.24 Shoppen: kollektionsbokse og produkternes rækkefølge
 
-```js
+```
   var SHOP_C = {"embroid":{"name":"EmbroiD","title":"The quiet collection","html":"<span class=\"idf-coll__bar\"><span class=\"idf-coll__h\" aria-hidden=\"true\"><span>The</span> <span class=\"idf-coll__logo\"><svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 -23.9 6489.4 1242.8\"><g fill=\"#ffffff\"><path d=\"M0.0 0.0L0.0 1195.0L778.4 1195.0L778.4 990.1L225.3 990.1L225.3 694.8L720.4 694.8L720.4 489.9L225.3 489.9L225.3 204.8L768.2 204.8L768.2 0.0L0.0 0.0Z\"/><path d=\"M907.5 348.2L907.5 1195.0L1122.6 1195.0L1122.6 694.8Q1122.6 607.7 1162.7 560.7Q1202.8 513.8 1276.2 513.8Q1341.1 513.8 1376.9 548.8Q1412.8 583.8 1412.8 653.8L1412.8 1195.0L1627.9 1195.0L1627.9 694.8Q1627.9 607.7 1668.0 560.7Q1708.1 513.8 1781.5 513.8Q1846.4 513.8 1882.3 548.8Q1918.1 583.8 1918.1 653.8L1918.1 1195.0L2133.2 1195.0L2133.2 638.4Q2133.2 536.0 2094.8 468.6Q2056.4 401.1 1992.4 367.8Q1928.4 334.6 1849.8 334.6Q1752.5 334.6 1699.6 370.4Q1646.7 406.3 1617.7 460.9L1586.9 460.9Q1557.9 404.5 1503.3 369.5Q1448.6 334.6 1358.2 334.6Q1274.5 334.6 1223.3 366.1Q1172.1 397.7 1149.9 440.4L1119.2 440.4L1119.2 348.2L907.5 348.2Z\"/><path d=\"M2595.2 1179.6Q2656.6 1218.9 2771.0 1218.9Q2873.4 1218.9 2960.5 1168.5Q3047.6 1118.1 3100.5 1020.8Q3153.4 923.5 3153.4 785.2L3153.4 757.9Q3153.4 619.6 3100.5 522.3Q3047.6 425.0 2960.5 374.7Q2873.4 324.3 2771.0 324.3Q2694.2 324.3 2642.1 342.2Q2590.0 360.2 2558.5 387.5Q2526.9 414.8 2508.1 445.5L2477.4 445.5L2477.4 0.0L2262.3 0.0L2262.3 1195.0L2474.0 1195.0L2474.0 1092.5L2504.7 1092.5Q2533.7 1140.3 2595.2 1179.6ZM2871.7 967.0Q2805.1 1031.1 2706.1 1031.1Q2607.1 1031.1 2540.5 967.0Q2474.0 903.0 2474.0 780.1L2474.0 763.0Q2474.0 640.1 2540.5 576.1Q2607.1 512.1 2706.1 512.1Q2806.9 512.1 2872.6 576.1Q2938.3 640.1 2938.3 763.0L2938.3 780.1Q2938.3 903.0 2871.7 967.0Z\"/><path d=\"M3282.5 348.2L3282.5 1195.0L3497.6 1195.0L3497.6 713.5Q3497.6 623.1 3550.5 579.5Q3603.4 536.0 3685.4 536.0L3791.2 536.0L3791.2 344.8L3688.8 344.8Q3630.7 344.8 3587.2 368.7Q3543.7 392.6 3524.9 443.8L3494.2 443.8L3494.2 348.2L3282.5 348.2Z\"/><path d=\"M4137.1 1167.6Q4237.8 1218.9 4364.1 1218.9Q4490.5 1218.9 4591.2 1167.6Q4691.9 1116.4 4749.9 1019.1Q4808.0 921.8 4808.0 785.2L4808.0 757.9Q4808.0 621.4 4749.9 524.0Q4691.9 426.7 4591.2 375.5Q4490.5 324.3 4364.1 324.3Q4237.8 324.3 4137.1 375.5Q4036.4 426.7 3978.3 524.0Q3920.3 621.4 3920.3 757.9L3920.3 785.2Q3920.3 921.8 3978.3 1019.1Q4036.4 1116.4 4137.1 1167.6ZM4528.0 963.6Q4463.1 1027.7 4364.1 1027.7Q4265.1 1027.7 4200.2 963.6Q4135.4 899.6 4135.4 780.1L4135.4 763.0Q4135.4 643.5 4200.2 579.5Q4265.1 515.5 4364.1 515.5Q4464.9 515.5 4528.9 579.5Q4592.9 643.5 4592.9 763.0L4592.9 780.1Q4592.9 899.6 4528.0 963.6Z\"/><path d=\"M4977.2 211.6Q5017.3 249.2 5075.3 249.2Q5135.1 249.2 5174.4 211.6Q5213.6 174.1 5213.6 112.6Q5213.6 51.2 5174.4 13.6Q5135.1 -23.9 5075.3 -23.9Q5017.3 -23.9 4977.2 13.6Q4937.1 51.2 4937.1 112.6Q4937.1 174.1 4977.2 211.6ZM4967.8 348.2L4967.8 1195.0L5182.9 1195.0L5182.9 348.2L4967.8 348.2Z\"/><g transform=\"translate(4851.4 0)\"><path d=\"M 1005.5,1187.1 C 1025.9,1194.5 1022.0,1194.7 758.8,1194.8 L 491.3,1195.0 L 491.3,0.0 L 799.1,0.0 C 1088.6,0.0 1107.0,0.4 1109.0,7.3 C 1118.4,39.2 1187.7,338.7 1195.1,378.9 C 1201.4,413.7 1201.6,463.7 1195.5,485.5 C 1192.9,494.9 1183.3,511.1 1174.2,521.5 C 1140.7,559.5 1094.2,568.5 1047.1,546.0 C 1018.9,532.7 984.6,498.9 970.1,470.6 C 958.4,447.6 941.8,382.6 938.6,346.5 C 936.6,324.4 936.1,315.0 931.8,312.5 C 928.6,310.8 923.4,312.5 914.3,315.7 C 913.2,316.1 912.2,316.5 911.1,316.8 C 898.9,321.1 881.7,324.6 872.9,324.7 C 855.9,324.8 808.7,307.8 790.4,295.1 C 784.3,290.8 778.5,287.3 777.4,287.3 C 776.3,287.3 774.4,327.1 773.2,375.8 C 771.5,446.6 768.9,475.1 760.5,518.4 C 722.4,715.4 653.7,914.9 574.2,1059.8 C 564.8,1076.9 559.0,1090.9 561.4,1090.9 C 567.9,1090.9 620.2,1031.0 641.6,998.9 C 692.9,922.1 741.7,796.6 771.9,664.1 C 775.5,648.1 782.9,618.4 788.3,598.1 L 798.0,561.1 L 808.8,579.7 C 823.0,603.9 860.4,641.6 888.9,660.5 C 902.1,669.3 910.5,677.6 908.9,680.3 C 907.4,682.8 900.8,692.9 894.2,702.6 C 874.7,731.4 869.1,751.8 868.9,795.3 C 868.7,842.7 878.3,871.8 903.4,900.3 L 919.7,918.9 L 903.0,935.1 C 893.9,944.1 881.3,961.7 875.2,974.3 C 859.9,1005.4 859.3,1053.3 873.8,1085.4 C 891.6,1125.2 942.0,1164.1 1005.5,1187.1 Z\"/><path d=\"M 1570.5,949.1 C 1562.0,951.5 1552.3,953.2 1548.8,953.0 C 1545.3,952.7 1503.2,949.1 1455.1,944.9 C 1407.0,940.7 1311.5,932.4 1242.8,926.5 C 949.5,901.1 959.7,902.7 933.9,877.8 C 884.3,829.8 894.2,726.1 951.1,696.5 C 954.6,694.7 957.3,693.1 960.1,691.8 C 978.2,683.1 1001.0,684.3 1267.5,698.8 C 1284.0,699.7 1301.4,700.6 1319.8,701.6 C 1387.4,705.3 1476.5,709.7 1517.9,711.4 C 1581.6,714.1 1595.3,715.8 1607.4,722.8 C 1629.3,735.4 1636.2,753.4 1636.2,797.3 C 1635.9,891.9 1616.7,936.3 1570.5,949.1 Z\"/><path d=\"M 1617.2,668.1 C 1606.2,675.3 1557.0,675.9 1457.2,670.0 C 1426.3,668.1 1317.6,662.7 1215.7,657.9 C 1113.8,653.0 1013.7,646.2 993.3,642.8 C 932.6,632.6 888.9,611.0 856.6,575.1 C 835.5,551.8 824.8,529.1 817.9,492.9 C 812.7,465.9 812.8,455.2 818.3,407.1 C 821.9,376.8 825.3,351.6 826.0,350.9 C 826.6,350.3 837.1,351.6 849.2,353.9 C 861.4,356.2 880.6,358.1 892.1,358.1 L 912.9,358.1 L 910.4,380.0 C 902.3,448.9 956.1,538.5 1025.1,570.8 C 1053.3,584.0 1058.3,585.0 1097.1,585.0 C 1134.0,584.9 1141.1,583.7 1159.8,573.8 C 1198.9,553.3 1225.0,515.6 1234.0,466.8 L 1239.1,439.3 L 1431.3,438.2 L 1623.5,437.1 L 1630.9,448.4 C 1637.4,458.3 1638.3,470.3 1638.3,547.4 C 1638.3,641.5 1635.8,655.9 1617.2,668.1 Z\"/><path d=\"M 1364.4,1184.2 C 1335.2,1190.3 1249.6,1192.4 1213.6,1188.0 C 1053.8,1168.4 957.0,1138.8 922.8,1098.8 C 879.6,1048.4 891.1,977.0 947.1,948.3 C 968.5,937.4 979.8,937.6 1147.0,953.6 C 1229.7,961.5 1419.1,978.7 1485.5,984.4 C 1557.7,990.6 1571.5,995.0 1576.2,1013.4 C 1580.5,1030.8 1558.7,1069.2 1526.2,1101.3 C 1481.0,1146.0 1434.8,1169.7 1364.4,1184.2 Z\"/><path d=\"M 1614.1,315.7 C 1604.5,324.7 1603.6,324.8 1424.7,324.8 L 1245.0,324.8 L 1232.3,313.3 C 1221.3,303.4 1218.2,295.4 1209.1,254.0 C 1203.4,227.7 1194.1,186.4 1188.6,162.4 C 1173.3,96.4 1162.3,45.5 1159.5,27.8 C 1158.1,19.1 1155.8,9.0 1154.5,5.4 C 1152.2,-0.2 1161.3,-0.7 1239.0,1.2 C 1336.6,3.8 1369.8,9.2 1421.1,31.2 C 1504.9,67.1 1559.6,117.4 1597.8,193.6 C 1625.1,248.1 1631.9,299.0 1614.1,315.7 Z\"/></g></g></svg></span></span><span class=\"idf-coll__sub\" aria-hidden=\"true\">Collection (quiet)</span><span class=\"idf-sr\">The EmbroiD collection</span></span>"},"graphid":{"name":"GraphiD","title":"The loud collection","html":"<span class=\"idf-coll__bar\"><span class=\"idf-coll__h\" aria-hidden=\"true\"><span>The</span> <span class=\"idf-coll__logo\"><svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 -23.9 6243.6 1560.3\"><g fill=\"#ffffff\"><path d=\"M217.6 1163.4Q317.5 1218.9 440.4 1218.9Q532.6 1218.9 585.5 1196.7Q638.4 1174.5 664.9 1142.0Q691.3 1109.6 703.3 1080.6L734.0 1080.6L734.0 1195.0L942.3 1195.0L942.3 583.8L437.0 583.8L437.0 775.0L720.4 775.0L720.4 792.1Q720.4 891.1 664.0 956.0Q607.7 1020.8 484.8 1020.8Q361.9 1020.8 293.6 944.9Q225.3 868.9 225.3 744.3L225.3 450.6Q225.3 324.3 293.6 250.9Q361.9 177.5 481.4 177.5Q561.6 177.5 614.5 207.4Q667.4 237.2 693.9 288.5Q720.4 339.7 720.4 402.8L720.4 416.5L942.3 416.5L942.3 409.7Q942.3 209.9 821.9 93.0Q701.6 -23.9 481.4 -23.9Q259.4 -23.9 129.7 99.8Q0.0 223.6 0.0 454.1L0.0 740.9Q0.0 894.5 58.8 1001.2Q117.7 1107.9 217.6 1163.4Z\"/><path d=\"M1071.4 348.2L1071.4 1195.0L1286.5 1195.0L1286.5 713.5Q1286.5 623.1 1339.4 579.5Q1392.3 536.0 1474.3 536.0L1580.1 536.0L1580.1 344.8L1477.7 344.8Q1419.6 344.8 1376.1 368.7Q1332.6 392.6 1313.8 443.8L1283.0 443.8L1283.0 348.2L1071.4 348.2Z\"/><path d=\"M1864.5 1187.3Q1936.2 1218.9 2026.7 1218.9Q2115.5 1218.9 2166.7 1193.2Q2217.9 1167.6 2241.8 1134.3Q2265.7 1101.1 2272.5 1080.6L2305.0 1080.6L2305.0 1082.3Q2305.0 1133.5 2345.9 1164.2Q2386.9 1195.0 2450.1 1195.0L2593.5 1195.0L2593.5 1017.4L2525.2 1017.4Q2477.4 1017.4 2477.4 966.2L2477.4 650.4Q2477.4 491.6 2380.1 408.0Q2282.8 324.3 2115.5 324.3Q2006.2 324.3 1930.2 357.6Q1854.3 390.9 1809.0 444.7Q1763.8 498.4 1743.3 563.3L1941.3 629.9Q1953.3 571.8 1992.5 535.1Q2031.8 498.4 2112.0 498.4Q2194.0 498.4 2231.5 536.8Q2269.1 575.3 2269.1 635.0L2269.1 682.8L2036.9 682.8Q1941.3 682.8 1867.1 712.7Q1792.8 742.6 1751.0 801.5Q1709.2 860.4 1709.2 947.4Q1709.2 1034.5 1751.0 1095.1Q1792.8 1155.7 1864.5 1187.3ZM2211.9 994.4Q2154.7 1044.7 2064.2 1044.7Q1996.0 1044.7 1960.1 1015.7Q1924.3 986.7 1924.3 940.6Q1924.3 894.5 1958.4 868.9Q1992.5 843.3 2052.3 843.3L2269.1 843.3L2269.1 860.4Q2269.1 944.0 2211.9 994.4Z\"/><path d=\"M2722.5 348.2L2722.5 1536.4L2937.6 1536.4L2937.6 1097.6L2968.4 1097.6Q2987.1 1126.7 3018.7 1154.8Q3050.3 1183.0 3102.4 1200.9Q3154.4 1218.9 3231.3 1218.9Q3333.7 1218.9 3420.8 1168.5Q3507.8 1118.1 3560.7 1020.8Q3613.7 923.5 3613.7 785.2L3613.7 757.9Q3613.7 619.6 3560.7 522.3Q3507.8 425.0 3420.8 374.7Q3333.7 324.3 3231.3 324.3Q3116.9 324.3 3055.4 362.7Q2994.0 401.1 2964.9 450.6L2934.2 450.6L2934.2 348.2L2722.5 348.2ZM3332.8 967.0Q3267.1 1031.1 3166.4 1031.1Q3067.4 1031.1 3000.8 967.0Q2934.2 903.0 2934.2 780.1L2934.2 763.0Q2934.2 640.1 3000.8 576.1Q3067.4 512.1 3166.4 512.1Q3265.4 512.1 3332.0 576.1Q3398.6 640.1 3398.6 763.0L3398.6 780.1Q3398.6 903.0 3332.8 967.0Z\"/><path d=\"M3742.7 0.0L3742.7 1195.0L3957.8 1195.0L3957.8 764.8Q3957.8 647.0 4012.5 581.2Q4067.1 515.5 4166.1 515.5Q4253.2 515.5 4300.1 563.3Q4347.1 611.1 4347.1 706.7L4347.1 1195.0L4562.2 1195.0L4562.2 689.6Q4562.2 583.8 4521.2 504.4Q4480.2 425.0 4406.0 379.8Q4331.7 334.6 4232.7 334.6Q4157.6 334.6 4108.9 352.5Q4060.3 370.4 4031.2 397.7Q4002.2 425.0 3988.6 452.3L3957.8 452.3L3957.8 0.0L3742.7 0.0Z\"/><path d=\"M4731.4 211.6Q4771.5 249.2 4829.5 249.2Q4889.3 249.2 4928.5 211.6Q4967.8 174.1 4967.8 112.6Q4967.8 51.2 4928.5 13.6Q4889.3 -23.9 4829.5 -23.9Q4771.5 -23.9 4731.4 13.6Q4691.2 51.2 4691.2 112.6Q4691.2 174.1 4731.4 211.6ZM4722.0 348.2L4722.0 1195.0L4937.1 1195.0L4937.1 348.2L4722.0 348.2Z\"/><g transform=\"translate(4605.6 0)\"><path d=\"M 1005.5,1187.1 C 1025.9,1194.5 1022.0,1194.7 758.8,1194.8 L 491.3,1195.0 L 491.3,0.0 L 799.1,0.0 C 1088.6,0.0 1107.0,0.4 1109.0,7.3 C 1118.4,39.2 1187.7,338.7 1195.1,378.9 C 1201.4,413.7 1201.6,463.7 1195.5,485.5 C 1192.9,494.9 1183.3,511.1 1174.2,521.5 C 1140.7,559.5 1094.2,568.5 1047.1,546.0 C 1018.9,532.7 984.6,498.9 970.1,470.6 C 958.4,447.6 941.8,382.6 938.6,346.5 C 936.6,324.4 936.1,315.0 931.8,312.5 C 928.6,310.8 923.4,312.5 914.3,315.7 C 913.2,316.1 912.2,316.5 911.1,316.8 C 898.9,321.1 881.7,324.6 872.9,324.7 C 855.9,324.8 808.7,307.8 790.4,295.1 C 784.3,290.8 778.5,287.3 777.4,287.3 C 776.3,287.3 774.4,327.1 773.2,375.8 C 771.5,446.6 768.9,475.1 760.5,518.4 C 722.4,715.4 653.7,914.9 574.2,1059.8 C 564.8,1076.9 559.0,1090.9 561.4,1090.9 C 567.9,1090.9 620.2,1031.0 641.6,998.9 C 692.9,922.1 741.7,796.6 771.9,664.1 C 775.5,648.1 782.9,618.4 788.3,598.1 L 798.0,561.1 L 808.8,579.7 C 823.0,603.9 860.4,641.6 888.9,660.5 C 902.1,669.3 910.5,677.6 908.9,680.3 C 907.4,682.8 900.8,692.9 894.2,702.6 C 874.7,731.4 869.1,751.8 868.9,795.3 C 868.7,842.7 878.3,871.8 903.4,900.3 L 919.7,918.9 L 903.0,935.1 C 893.9,944.1 881.3,961.7 875.2,974.3 C 859.9,1005.4 859.3,1053.3 873.8,1085.4 C 891.6,1125.2 942.0,1164.1 1005.5,1187.1 Z\"/><path d=\"M 1570.5,949.1 C 1562.0,951.5 1552.3,953.2 1548.8,953.0 C 1545.3,952.7 1503.2,949.1 1455.1,944.9 C 1407.0,940.7 1311.5,932.4 1242.8,926.5 C 949.5,901.1 959.7,902.7 933.9,877.8 C 884.3,829.8 894.2,726.1 951.1,696.5 C 954.6,694.7 957.3,693.1 960.1,691.8 C 978.2,683.1 1001.0,684.3 1267.5,698.8 C 1284.0,699.7 1301.4,700.6 1319.8,701.6 C 1387.4,705.3 1476.5,709.7 1517.9,711.4 C 1581.6,714.1 1595.3,715.8 1607.4,722.8 C 1629.3,735.4 1636.2,753.4 1636.2,797.3 C 1635.9,891.9 1616.7,936.3 1570.5,949.1 Z\"/><path d=\"M 1617.2,668.1 C 1606.2,675.3 1557.0,675.9 1457.2,670.0 C 1426.3,668.1 1317.6,662.7 1215.7,657.9 C 1113.8,653.0 1013.7,646.2 993.3,642.8 C 932.6,632.6 888.9,611.0 856.6,575.1 C 835.5,551.8 824.8,529.1 817.9,492.9 C 812.7,465.9 812.8,455.2 818.3,407.1 C 821.9,376.8 825.3,351.6 826.0,350.9 C 826.6,350.3 837.1,351.6 849.2,353.9 C 861.4,356.2 880.6,358.1 892.1,358.1 L 912.9,358.1 L 910.4,380.0 C 902.3,448.9 956.1,538.5 1025.1,570.8 C 1053.3,584.0 1058.3,585.0 1097.1,585.0 C 1134.0,584.9 1141.1,583.7 1159.8,573.8 C 1198.9,553.3 1225.0,515.6 1234.0,466.8 L 1239.1,439.3 L 1431.3,438.2 L 1623.5,437.1 L 1630.9,448.4 C 1637.4,458.3 1638.3,470.3 1638.3,547.4 C 1638.3,641.5 1635.8,655.9 1617.2,668.1 Z\"/><path d=\"M 1364.4,1184.2 C 1335.2,1190.3 1249.6,1192.4 1213.6,1188.0 C 1053.8,1168.4 957.0,1138.8 922.8,1098.8 C 879.6,1048.4 891.1,977.0 947.1,948.3 C 968.5,937.4 979.8,937.6 1147.0,953.6 C 1229.7,961.5 1419.1,978.7 1485.5,984.4 C 1557.7,990.6 1571.5,995.0 1576.2,1013.4 C 1580.5,1030.8 1558.7,1069.2 1526.2,1101.3 C 1481.0,1146.0 1434.8,1169.7 1364.4,1184.2 Z\"/><path d=\"M 1614.1,315.7 C 1604.5,324.7 1603.6,324.8 1424.7,324.8 L 1245.0,324.8 L 1232.3,313.3 C 1221.3,303.4 1218.2,295.4 1209.1,254.0 C 1203.4,227.7 1194.1,186.4 1188.6,162.4 C 1173.3,96.4 1162.3,45.5 1159.5,27.8 C 1158.1,19.1 1155.8,9.0 1154.5,5.4 C 1152.2,-0.2 1161.3,-0.7 1239.0,1.2 C 1336.6,3.8 1369.8,9.2 1421.1,31.2 C 1504.9,67.1 1559.6,117.4 1597.8,193.6 C 1625.1,248.1 1631.9,299.0 1614.1,315.7 Z\"/></g></g></svg></span></span><span class=\"idf-coll__sub\" aria-hidden=\"true\">Collection (loud)</span><span class=\"idf-sr\">The GraphiD collection</span></span>"}};
   function shop() {
     var list = document.querySelector('.product-list');
@@ -2267,7 +2267,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.25 Produktkort: størrelsesbokse og priser på linje
 
-```js
+```
   var sizeN = 0;
   function oneSize(root) {
     root.querySelectorAll('.product-list-item-add-to-cart').forEach(function (a) {
@@ -2348,7 +2348,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.26 Favoritter, der gemmes i browseren
 
-```js
+```
   var FAV_KEY = 'idf-favs', FAV_O = '<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m480-120-58-52q-101-91-167-157T150-447.5Q111-500 95.5-544T80-634q0-94 63-157t157-63q52 0 99 22t81 62q34-40 81-62t99-22q94 0 157 63t63 157q0 46-15.5 90T810-447.5Q771-395 705-329T538-172l-58 52Zm0-108q96-86 158-147.5t98-107q36-45.5 50-81t14-70.5q0-60-40-100t-100-40q-47 0-87 26.5T518-680h-76q-15-41-55-67.5T300-774q-60 0-100 40t-40 100q0 35 14 70.5t50 81q36 45.5 98 107T480-228Zm0-273Z"/></svg>', FAV_F = FAV_O.replace(/Zm0-108[^"]*/, 'Z');
   function favs() { try { var a = JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
   function isFav(u) { return favs().some(function (f) { return f.u === u; }); }
@@ -2362,7 +2362,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.27 Hjertet på produktbillederne
 
-```js
+```
   function paintHeart(b) { var on = isFav(b.getAttribute('data-fav')); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.innerHTML = on ? FAV_F : FAV_O; }
   function paintHearts(u) { document.querySelectorAll('.idf-heart[data-fav]').forEach(function (b) { if (!u || b.getAttribute('data-fav') === u) paintHeart(b); }); }
   function heartBtn(item, label) {
@@ -2388,7 +2388,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.28 Produktsiden
 
-```js
+```
   function product() {
     var pd = document.querySelector('.product-detail');
     if (!pd || pd.querySelector('.idf-pdp')) return;
@@ -2588,7 +2588,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.29 Strukturerede data (JSON-LD) i shoppen og på produktsiderne
 
-```js
+```
   var LD_SITE = 'https://www.idefy.global';
   function ldAdd(o) { var s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(o); document.head.appendChild(s); return s; }
   function ldCrumbs(url, list) {
@@ -2663,7 +2663,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.30 Kontosiden
 
-```js
+```
   var acctDone = false, acctRuns = 0;
   function acctWhenReady(n) {
     if (acctDone) return;
@@ -3278,7 +3278,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.31 Log ind, nulstil adgangskode og opret konto
 
-```js
+```
   function account() {
     var LOCK = 'url("data:image/svg+xml,' + encodeURIComponent('<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm0-80h480v-400H240v400Zm240-120q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80ZM240-160v-400 400Z"/></svg>') + '")';
     var CSS = ':root{--idf-lock:' + LOCK + '}' + ":root {--w: 100vw;--x: tan(atan2(var(--w), 1px));--t: 0;--ua: calc(max(var(--x), 320) / 390 * (1 - var(--t)) * 0.0625rem);--ub: calc(var(--t) * var(--x) / 1280 * 0.0625rem);}@media (min-width: 1025px) { :root { --t: 1; } }* { font-family: \"Space Grotesk\", sans-serif !important; border-radius: 0 !important; box-shadow: none !important; }div:has(> h1) { width: calc(374 * var(--ua) + 480 * var(--ub)) !important; max-width: calc(100% - calc(16 * var(--ua) + 48 * var(--ub))); box-sizing: border-box; padding: calc(8 * var(--ua) + 16 * var(--ub)) !important; background: #fff !important; color: #000; text-align: left !important; }h1 { margin: 0 0 calc(8 * var(--ua) + 16 * var(--ub)) !important; text-align: center !important; font-weight: 700 !important; font-size: calc(24 * var(--ua) + 36 * var(--ub)) !important; line-height: calc(32 * var(--ua) + 42 * var(--ub)) !important; letter-spacing: calc(0 * var(--ua) + -1.08 * var(--ub)) !important; color: #000 !important; }form div:has(> input) { display: flex; align-items: center; box-sizing: border-box; height: calc(40 * var(--ua) + 64 * var(--ub)) !important; padding: 0 calc(7 * var(--ua) + 14 * var(--ub)) !important; border: calc(1 * var(--ua) + 2 * var(--ub)) solid #CFC4C5 !important; background: #fff !important; margin: 0 0 calc(8 * var(--ua) + 16 * var(--ub)) !important; }form div:has(> div > input) { margin: 0 !important; padding: 0 !important; border: 0 !important; }input { width: 100%; height: 100% !important; border: 0 !important; background: transparent !important; padding: 0 !important; font-weight: 400 !important; font-size: calc(16 * var(--ua) + 20 * var(--ub)) !important; line-height: calc(24 * var(--ua) + 28 * var(--ub)) !important; color: #000 !important; }input::placeholder { color: #737373 !important; opacity: 1; }input:-webkit-autofill { -webkit-box-shadow: 0 0 0 100vmax #fff inset !important; -webkit-text-fill-color: #000; }button { display: flex !important; align-items: center; justify-content: center; width: 100%; height: calc(48 * var(--ua) + 64 * var(--ub)) !important; margin: 0 !important; padding: 0 calc(8 * var(--ua) + 16 * var(--ub)) !important; border: 0 !important; background: #000 !important; color: #fff !important; font-weight: 700 !important; font-size: calc(14 * var(--ua) + 20 * var(--ub)) !important; line-height: calc(20 * var(--ua) + 28 * var(--ub)) !important; letter-spacing: 0 !important; text-transform: uppercase; cursor: pointer; }button span { font: inherit !important; }button[hidden] { display: none !important; }footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: calc(8 * var(--ua) + 16 * var(--ub)); margin-top: calc(8 * var(--ua) + 16 * var(--ub)) !important; padding: 0 !important; }footer a, fieldset a { display: inline-flex !important; align-items: center; gap: calc(4 * var(--ua) + 8 * var(--ub)); margin: 0 !important; padding: 0 !important; font-weight: 400 !important; font-size: calc(16 * var(--ua) + 16 * var(--ub)) !important; line-height: calc(24 * var(--ua) + 24 * var(--ub)) !important; letter-spacing: 0 !important; text-transform: none !important; color: #000 !important; text-decoration: none !important; }footer a span, fieldset a * { font: inherit !important; letter-spacing: inherit !important; text-transform: inherit !important; }\n@media not all and (pointer: coarse) {\nfooter a:hover, fieldset a:hover { background: #000 !important; color: #fff !important; }\nfooter a:active, fieldset a:active { background: #000 !important; color: #fff !important; }\nfooter a:active, fieldset a:active { font-weight: 700; }\n}\n@media (pointer: coarse) {\nfooter a.idf-p:not(#idf-p0), fieldset a.idf-p:not(#idf-p0) { background: #000 !important; color: #fff !important; }\n}#user-profile-page-root legend { margin-bottom: calc(8 * var(--ua) + 16 * var(--ub)) !important; font-weight: 700 !important; font-size: calc(12 * var(--ua) + 20 * var(--ub)) !important; line-height: calc(16 * var(--ua) + 28 * var(--ub)) !important; letter-spacing: calc(1.9 * var(--ua) + 3.2 * var(--ub)) !important; text-transform: uppercase; color: #737373 !important; }#user-profile-page-root div:has(> label + div) { display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: calc(4 * var(--ua) + 8 * var(--ub)); height: auto !important; padding: 0 0 calc(8 * var(--ua) + 16 * var(--ub)) !important; }#user-profile-page-root label { width: auto !important; height: auto !important; white-space: normal !important; overflow: visible !important; font-weight: 700 !important; font-size: calc(12 * var(--ua) + 20 * var(--ub)) !important; line-height: calc(16 * var(--ua) + 28 * var(--ub)) !important; letter-spacing: calc(1.9 * var(--ua) + 3.2 * var(--ub)) !important; text-transform: uppercase; color: #000 !important; }#user-profile-page-root label + div { flex: none !important; width: 100% !important; max-width: none !important; }#user-profile-page-root label + div:not(:has(> input)) { display: flex !important; align-items: center; box-sizing: border-box; height: calc(40 * var(--ua) + 64 * var(--ub)) !important; padding: 0 calc(7 * var(--ua) + 14 * var(--ub)) !important; border: calc(1 * var(--ua) + 2 * var(--ub)) solid #CFC4C5 !important; background: #fff !important; }#user-profile-page-root label + div:not(:has(> input)) > div, #user-profile-page-root label + div:not(:has(> input)) > div > div { height: auto !important; }#user-profile-page-root label + div:not(:has(> input)) > div { flex: 1; font-size: calc(16 * var(--ua) + 20 * var(--ub)) !important; line-height: calc(24 * var(--ua) + 28 * var(--ub)) !important; color: #000 !important; }#user-profile-page-root label + div select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }#user-profile-page-root label + div:has(select) { position: relative; }a:focus-visible, button:focus-visible, form div:has(> input:focus-visible) { outline: 2px solid #000 !important; outline-offset: 3px !important; }input:focus-visible { outline: 0 !important; }a[href*=\"request-reset\"]::before, footer a[href=\"/account/login\"]::before { content: \"\"; flex: none; width: calc(24 * var(--ua) + 32 * var(--ub)); height: calc(24 * var(--ua) + 32 * var(--ub)); background: currentColor; -webkit-mask: var(--idf-lock) center / contain no-repeat; mask: var(--idf-lock) center / contain no-repeat; }\n@media (pointer: coarse) { html, html * { -webkit-tap-highlight-color: transparent !important; } }";
@@ -3324,7 +3324,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.32 "Basket" i stedet for "cart" i kurven
 
-```js
+```
   var cartTitle = 'Your basket';
   var BASKET = [[/^Shopping Cart$/, function () { return cartTitle; }], [/^You have nothing in your shopping cart\.$/, 'You have nothing in your shopping basket.'], [/^Added to cart!$/, 'Added to your basket!'], [/^View Cart(\s*\(\d+\))?$/, function (m, n) { return 'View basket' + (n || ''); }]];
   function basketWords() {
@@ -3349,7 +3349,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.33 Tallet på kurv-ikonet
 
-```js
+```
   function cartCount() {
     var a = document.querySelector('.idf-header a[href="/cart"]'); if (!a) return;
     var q = document.querySelector('.sqs-cart-quantity'), n = q ? parseInt(q.textContent, 10) || 0 : 0;
@@ -3374,7 +3374,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.34 "Continue shopping" og shoplinks
 
-```js
+```
   ['pointerover', 'focusin', 'click'].forEach(function (t) {
     document.addEventListener(t, function (e) {
       var a = e.target.closest && e.target.closest('a.cart-continue-button');
@@ -3385,7 +3385,7 @@ Står i Squarespace under Code Injection, feltet Footer, og indlæses på alle s
 
 ### 2.35 Kontaktformularens skjulte felter og start af koden
 
-```js
+```
   function hiddenFieldNames() {
     document.querySelectorAll('[aria-hidden="true"] > input[tabindex="-1"]:not([aria-label])').forEach(function (i) { i.setAttribute('aria-label', 'Leave this field empty'); });
     document.querySelectorAll('textarea.g-recaptcha-response:not([aria-label])').forEach(function (t) { t.setAttribute('aria-label', 'reCAPTCHA response'); });
@@ -3404,7 +3404,7 @@ Kodeblokken på forsiden.
 
 ### 3.1 Topbilledet (hero)
 
-```html
+```
 <div class="idf idf-page idf-home">
 <section class="idf-hero" aria-labelledby="idf-home-h1">
 <div class="idf-hero__media">
@@ -3439,7 +3439,7 @@ Kodeblokken på forsiden.
 
 ### 3.2 Kollektionerne EmbroiD og GraphiD
 
-```html
+```
 <section class="idf-coll idf-coll--embroid" aria-labelledby="idf-coll-embroid">
 <div class="idf-coll__bar">
 <h3 id="idf-coll-embroid"><span>The</span> <span class="idf-coll__logo"><svg aria-hidden="true" focusable="false" viewBox="0 -23.9 6489.4 1242.8"><g fill="#ffffff"><path d="M0.0 0.0L0.0 1195.0L778.4 1195.0L778.4 990.1L225.3 990.1L225.3 694.8L720.4 694.8L720.4 489.9L225.3 489.9L225.3 204.8L768.2 204.8L768.2 0.0L0.0 0.0Z"/><path d="M907.5 348.2L907.5 1195.0L1122.6 1195.0L1122.6 694.8Q1122.6 607.7 1162.7 560.7Q1202.8 513.8 1276.2 513.8Q1341.1 513.8 1376.9 548.8Q1412.8 583.8 1412.8 653.8L1412.8 1195.0L1627.9 1195.0L1627.9 694.8Q1627.9 607.7 1668.0 560.7Q1708.1 513.8 1781.5 513.8Q1846.4 513.8 1882.3 548.8Q1918.1 583.8 1918.1 653.8L1918.1 1195.0L2133.2 1195.0L2133.2 638.4Q2133.2 536.0 2094.8 468.6Q2056.4 401.1 1992.4 367.8Q1928.4 334.6 1849.8 334.6Q1752.5 334.6 1699.6 370.4Q1646.7 406.3 1617.7 460.9L1586.9 460.9Q1557.9 404.5 1503.3 369.5Q1448.6 334.6 1358.2 334.6Q1274.5 334.6 1223.3 366.1Q1172.1 397.7 1149.9 440.4L1119.2 440.4L1119.2 348.2L907.5 348.2Z"/><path d="M2595.2 1179.6Q2656.6 1218.9 2771.0 1218.9Q2873.4 1218.9 2960.5 1168.5Q3047.6 1118.1 3100.5 1020.8Q3153.4 923.5 3153.4 785.2L3153.4 757.9Q3153.4 619.6 3100.5 522.3Q3047.6 425.0 2960.5 374.7Q2873.4 324.3 2771.0 324.3Q2694.2 324.3 2642.1 342.2Q2590.0 360.2 2558.5 387.5Q2526.9 414.8 2508.1 445.5L2477.4 445.5L2477.4 0.0L2262.3 0.0L2262.3 1195.0L2474.0 1195.0L2474.0 1092.5L2504.7 1092.5Q2533.7 1140.3 2595.2 1179.6ZM2871.7 967.0Q2805.1 1031.1 2706.1 1031.1Q2607.1 1031.1 2540.5 967.0Q2474.0 903.0 2474.0 780.1L2474.0 763.0Q2474.0 640.1 2540.5 576.1Q2607.1 512.1 2706.1 512.1Q2806.9 512.1 2872.6 576.1Q2938.3 640.1 2938.3 763.0L2938.3 780.1Q2938.3 903.0 2871.7 967.0Z"/><path d="M3282.5 348.2L3282.5 1195.0L3497.6 1195.0L3497.6 713.5Q3497.6 623.1 3550.5 579.5Q3603.4 536.0 3685.4 536.0L3791.2 536.0L3791.2 344.8L3688.8 344.8Q3630.7 344.8 3587.2 368.7Q3543.7 392.6 3524.9 443.8L3494.2 443.8L3494.2 348.2L3282.5 348.2Z"/><path d="M4137.1 1167.6Q4237.8 1218.9 4364.1 1218.9Q4490.5 1218.9 4591.2 1167.6Q4691.9 1116.4 4749.9 1019.1Q4808.0 921.8 4808.0 785.2L4808.0 757.9Q4808.0 621.4 4749.9 524.0Q4691.9 426.7 4591.2 375.5Q4490.5 324.3 4364.1 324.3Q4237.8 324.3 4137.1 375.5Q4036.4 426.7 3978.3 524.0Q3920.3 621.4 3920.3 757.9L3920.3 785.2Q3920.3 921.8 3978.3 1019.1Q4036.4 1116.4 4137.1 1167.6ZM4528.0 963.6Q4463.1 1027.7 4364.1 1027.7Q4265.1 1027.7 4200.2 963.6Q4135.4 899.6 4135.4 780.1L4135.4 763.0Q4135.4 643.5 4200.2 579.5Q4265.1 515.5 4364.1 515.5Q4464.9 515.5 4528.9 579.5Q4592.9 643.5 4592.9 763.0L4592.9 780.1Q4592.9 899.6 4528.0 963.6Z"/><path d="M4977.2 211.6Q5017.3 249.2 5075.3 249.2Q5135.1 249.2 5174.4 211.6Q5213.6 174.1 5213.6 112.6Q5213.6 51.2 5174.4 13.6Q5135.1 -23.9 5075.3 -23.9Q5017.3 -23.9 4977.2 13.6Q4937.1 51.2 4937.1 112.6Q4937.1 174.1 4977.2 211.6ZM4967.8 348.2L4967.8 1195.0L5182.9 1195.0L5182.9 348.2L4967.8 348.2Z"/><g transform="translate(4851.4 0)"><path d="M 1005.5,1187.1 C 1025.9,1194.5 1022.0,1194.7 758.8,1194.8 L 491.3,1195.0 L 491.3,0.0 L 799.1,0.0 C 1088.6,0.0 1107.0,0.4 1109.0,7.3 C 1118.4,39.2 1187.7,338.7 1195.1,378.9 C 1201.4,413.7 1201.6,463.7 1195.5,485.5 C 1192.9,494.9 1183.3,511.1 1174.2,521.5 C 1140.7,559.5 1094.2,568.5 1047.1,546.0 C 1018.9,532.7 984.6,498.9 970.1,470.6 C 958.4,447.6 941.8,382.6 938.6,346.5 C 936.6,324.4 936.1,315.0 931.8,312.5 C 928.6,310.8 923.4,312.5 914.3,315.7 C 913.2,316.1 912.2,316.5 911.1,316.8 C 898.9,321.1 881.7,324.6 872.9,324.7 C 855.9,324.8 808.7,307.8 790.4,295.1 C 784.3,290.8 778.5,287.3 777.4,287.3 C 776.3,287.3 774.4,327.1 773.2,375.8 C 771.5,446.6 768.9,475.1 760.5,518.4 C 722.4,715.4 653.7,914.9 574.2,1059.8 C 564.8,1076.9 559.0,1090.9 561.4,1090.9 C 567.9,1090.9 620.2,1031.0 641.6,998.9 C 692.9,922.1 741.7,796.6 771.9,664.1 C 775.5,648.1 782.9,618.4 788.3,598.1 L 798.0,561.1 L 808.8,579.7 C 823.0,603.9 860.4,641.6 888.9,660.5 C 902.1,669.3 910.5,677.6 908.9,680.3 C 907.4,682.8 900.8,692.9 894.2,702.6 C 874.7,731.4 869.1,751.8 868.9,795.3 C 868.7,842.7 878.3,871.8 903.4,900.3 L 919.7,918.9 L 903.0,935.1 C 893.9,944.1 881.3,961.7 875.2,974.3 C 859.9,1005.4 859.3,1053.3 873.8,1085.4 C 891.6,1125.2 942.0,1164.1 1005.5,1187.1 Z"/><path d="M 1570.5,949.1 C 1562.0,951.5 1552.3,953.2 1548.8,953.0 C 1545.3,952.7 1503.2,949.1 1455.1,944.9 C 1407.0,940.7 1311.5,932.4 1242.8,926.5 C 949.5,901.1 959.7,902.7 933.9,877.8 C 884.3,829.8 894.2,726.1 951.1,696.5 C 954.6,694.7 957.3,693.1 960.1,691.8 C 978.2,683.1 1001.0,684.3 1267.5,698.8 C 1284.0,699.7 1301.4,700.6 1319.8,701.6 C 1387.4,705.3 1476.5,709.7 1517.9,711.4 C 1581.6,714.1 1595.3,715.8 1607.4,722.8 C 1629.3,735.4 1636.2,753.4 1636.2,797.3 C 1635.9,891.9 1616.7,936.3 1570.5,949.1 Z"/><path d="M 1617.2,668.1 C 1606.2,675.3 1557.0,675.9 1457.2,670.0 C 1426.3,668.1 1317.6,662.7 1215.7,657.9 C 1113.8,653.0 1013.7,646.2 993.3,642.8 C 932.6,632.6 888.9,611.0 856.6,575.1 C 835.5,551.8 824.8,529.1 817.9,492.9 C 812.7,465.9 812.8,455.2 818.3,407.1 C 821.9,376.8 825.3,351.6 826.0,350.9 C 826.6,350.3 837.1,351.6 849.2,353.9 C 861.4,356.2 880.6,358.1 892.1,358.1 L 912.9,358.1 L 910.4,380.0 C 902.3,448.9 956.1,538.5 1025.1,570.8 C 1053.3,584.0 1058.3,585.0 1097.1,585.0 C 1134.0,584.9 1141.1,583.7 1159.8,573.8 C 1198.9,553.3 1225.0,515.6 1234.0,466.8 L 1239.1,439.3 L 1431.3,438.2 L 1623.5,437.1 L 1630.9,448.4 C 1637.4,458.3 1638.3,470.3 1638.3,547.4 C 1638.3,641.5 1635.8,655.9 1617.2,668.1 Z"/><path d="M 1364.4,1184.2 C 1335.2,1190.3 1249.6,1192.4 1213.6,1188.0 C 1053.8,1168.4 957.0,1138.8 922.8,1098.8 C 879.6,1048.4 891.1,977.0 947.1,948.3 C 968.5,937.4 979.8,937.6 1147.0,953.6 C 1229.7,961.5 1419.1,978.7 1485.5,984.4 C 1557.7,990.6 1571.5,995.0 1576.2,1013.4 C 1580.5,1030.8 1558.7,1069.2 1526.2,1101.3 C 1481.0,1146.0 1434.8,1169.7 1364.4,1184.2 Z"/><path d="M 1614.1,315.7 C 1604.5,324.7 1603.6,324.8 1424.7,324.8 L 1245.0,324.8 L 1232.3,313.3 C 1221.3,303.4 1218.2,295.4 1209.1,254.0 C 1203.4,227.7 1194.1,186.4 1188.6,162.4 C 1173.3,96.4 1162.3,45.5 1159.5,27.8 C 1158.1,19.1 1155.8,9.0 1154.5,5.4 C 1152.2,-0.2 1161.3,-0.7 1239.0,1.2 C 1336.6,3.8 1369.8,9.2 1421.1,31.2 C 1504.9,67.1 1559.6,117.4 1597.8,193.6 C 1625.1,248.1 1631.9,299.0 1614.1,315.7 Z"/></g></g></svg><span class="idf-sr">EmbroiD</span></span></h3>
@@ -3472,7 +3472,7 @@ Kodeblokken på forsiden.
 
 ### 3.3 Filosofien
 
-```html
+```
 <section class="idf-box idf-box--philosophy" aria-labelledby="idf-home-philosophy">
 <h2 id="idf-home-philosophy"><span class="idf-brand">iDEFY</span>: Enough is enough.</h2>
 <p class="idf-box__text"><span class="idf-brand">iDEFY</span> is a movement - a statement manifested in clothing. It’s an intelligent, quiet way of being…</p>
@@ -3482,7 +3482,7 @@ Kodeblokken på forsiden.
 
 ### 3.4 Donationer
 
-```html
+```
 <section class="idf-box idf-box--donate" aria-labelledby="idf-home-donate">
 <h2 id="idf-home-donate">Please consider donating</h2>
 <p class="idf-box__text">We have carefully selected eight NGOs to promote. Would you consider making a small donation?</p>
@@ -3495,7 +3495,7 @@ Kodeblokken på forsiden.
 
 ### 3.5 Strukturerede data (JSON-LD)
 
-```html
+```
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.idefy.global/#webpage","url":"https://www.idefy.global/","name":"iDEFY","description":"A movement of people who defy injustice in an intelligent, non-violent way, manifested in casual apparel.","inLanguage":"en","isPartOf":{"@id":"https://www.idefy.global/#website"},"about":{"@id":"https://www.idefy.global/#brand"},"publisher":{"@id":"https://www.idefy.global/#organization"}}</script>
 ```
 
@@ -3503,7 +3503,7 @@ Kodeblokken på forsiden.
 
 Kodeblokken på /accessibility.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label"><span class="idf-brand">iDEFY</span>’s Accessibility Statement</p>
@@ -3537,7 +3537,7 @@ Kodeblokken på /accessibility.
 
 Kodeblokken på /contact.
 
-```html
+```
 <div class="idf idf-page idf-contact">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Please say hi</p>
@@ -3552,7 +3552,7 @@ Kodeblokken på /contact.
 
 Kodeblokken på /founder-story.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">How <span class="idf-brand">iDEFY</span> was born</p>
@@ -3579,7 +3579,7 @@ Kodeblokken på /founder-story.
 
 Kodeblokken på /legal-notice.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label"><span class="idf-brand">iDEFY</span> Imprint</p>
@@ -3616,7 +3616,7 @@ Kodeblokken på /legal-notice.
 
 Kodeblokken på /manifesto.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">About <span class="idf-brand">iDEFY</span></p>
@@ -3700,7 +3700,7 @@ Kodeblokken på /manifesto.
 
 Kodeblokken på /order-status.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Information about your order</p>
@@ -3742,7 +3742,7 @@ Kodeblokken på /order-status.
 
 Kodeblokken på /privacy.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Information security policy</p>
@@ -3792,7 +3792,7 @@ Kodeblokken på /privacy.
 
 Kodeblokken på /refunds-and-returns.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label"><span class="idf-brand">iDEFY</span>’s policies on Returns &amp; Refunds</p>
@@ -3836,7 +3836,7 @@ Kodeblokken på /refunds-and-returns.
 
 Kodeblokken på /responsibility.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Responsibility and Sustainability</p>
@@ -3889,7 +3889,7 @@ Kodeblokken på /responsibility.
 
 Kodeblokken på /shipping-info.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Information about delivery</p>
@@ -3931,7 +3931,7 @@ Kodeblokken på /shipping-info.
 
 Kodeblokken på /size-charts.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Size Information</p>
@@ -4146,7 +4146,7 @@ Kodeblokken på /size-charts.
 
 Kodeblokken på /terms-of-use.
 
-```html
+```
 <div class="idf idf-page">
 <div class="idf-top">
 <p class="idf-top__kicker idf-label">Rules</p>
@@ -4197,7 +4197,7 @@ Kodeblokken på /terms-of-use.
 
 Kodeblokken på /videoer.
 
-```html
+```
 <style>.idf-vids .idf-top h1 { margin-top: 0; }
 .idf-vid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: calc(8 * var(--ua) + 16 * var(--ub)); justify-content: start; }
 @media (min-width: 1025px) { .idf-vid { grid-template-columns: repeat(3, calc((100% - 2 * calc(8 * var(--ua) + 16 * var(--ub))) / 5)); } }
